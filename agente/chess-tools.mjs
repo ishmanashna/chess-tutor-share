@@ -3935,7 +3935,7 @@ function glyphsFromNags(nags) {
   }
   return glyphs;
 }
-function loadGameTree(pgn) {
+function loadGameTree(pgn, { variationStarts } = {}) {
   const empty = emptyTree("No hay una partida en el PGN.");
   try {
     const games = parsePgn(String(pgn ?? ""));
@@ -3964,7 +3964,10 @@ function loadGameTree(pgn) {
       ok: true,
       error: null,
       headers,
-      nodes
+      nodes,
+      // The book adapter knows which child paths the printed source
+      // names as alternatives, even if PGN serialized them in slot zero.
+      ...Array.isArray(variationStarts) && { variationStarts: new Set(variationStarts.map(pathKey)) }
     };
   } catch {
     return emptyTree("No se pudo leer el PGN.");
@@ -3973,6 +3976,16 @@ function loadGameTree(pgn) {
 function nodeAt(tree, path5) {
   if (!tree?.ok) return null;
   return tree.nodes.get(pathKey(path5)) ?? null;
+}
+function firstChildOnLine(tree, parent, child) {
+  if (!child || tree.variationStarts?.has(pathKey(child.path))) return null;
+  if (tree.variationStarts && child.exploratory && !parent?.exploratory) return null;
+  return child;
+}
+function lineContinuation(tree, path5) {
+  const parent = nodeAt(tree, path5);
+  if (!parent?.childCount) return null;
+  return firstChildOnLine(tree, parent, nodeAt(tree, [...path5, 0]));
 }
 function emptyTree(error) {
   const nodes = /* @__PURE__ */ new Map();
@@ -4884,8 +4897,7 @@ function mainlinePlies(tree) {
   let path5 = [];
   while (true) {
     const parent = nodeAt(tree, path5);
-    if (!parent || parent.childCount === 0) break;
-    const child = nodeAt(tree, [...path5, 0]);
+    const child = lineContinuation(tree, path5);
     if (!child) break;
     const move = parseSan(pos, child.san);
     if (!move) break;
