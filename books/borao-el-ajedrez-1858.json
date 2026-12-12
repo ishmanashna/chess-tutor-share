@@ -1,0 +1,575 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "borao-el-ajedrez-1858",
+    "title": "El ajedrez",
+    "subtitle": "Selección de 1858: prólogo, variantes históricas y reglas de urbanidad",
+    "author": "Jerónimo Borao",
+    "year": 1858,
+    "lang": "es",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://es.wikisource.org/wiki/%C3%8Dndice:El_ajedrez.djvu"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "410dbc87cc7f802618f13a8fd88e6de0fc8c2acedd358e6c3e3b0191eec4d1a1",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "text",
+      "title": "Prólogo",
+      "region": {
+        "notation": "algebraic-es"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "410dbc87cc7f802618f13a8fd88e6de0fc8c2acedd358e6c3e3b0191eec4d1a1",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PRÓLOGO.",
+          "span": {
+            "page": 1,
+            "from": 0,
+            "to": 8
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Parecerá estraño á mis lectores, sobre todo si conocen alguna de mis obras, el que, dedicado á la poesía y á estudios puramente literarios y sobre todo sin llegar en la práctica ni aun á los medianos jugadores de ajedrez, me haya decidido á componer y publicar este libro, que unos tendrán por empresa fútil, otros por tarea desproporcionada, y, los mas, por obra deslucida.",
+          "span": {
+            "page": 1,
+            "from": 10,
+            "to": 384
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "He tenido, sin embargo, varias razones impulsivas que me han estimulado á este trabajo. Primera: el entusiasmo que me ha inspirado así la historia, como los recursos de este admirable juego. Segunda: el deseo de dar á conocer, por medio de este tratado, la traduccion (primera á mi saber) del poema latino que Vida escribió en loor del ajedrez y que, á mi ruego, ha desempeñado, con mucha inteligencia y poesía, el jóven D. Angel Gallifa.",
+          "span": {
+            "page": 1,
+            "from": 386,
+            "to": 824
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Tercera: el considerar que las obras mas conocidas de ajedrez no solo están casi destituidas de noticias históricas y de dotes literarias, sino aun faltas del buen método que requiere toda obra didáctica, como escritas, comunmente, por quienes tenian tanto de jugadores como poco de escritores.",
+          "span": {
+            "page": 1,
+            "from": 826,
+            "to": 1120
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Mi objeto es generalizar en España, en cuanto esté de mi parte, los conocimientos históricos y teóricos del ajedrez, y desnudar á este tratado, en lo posible, del lenguage algebraico que retrae, no sin razon, á muchos aficionados.",
+          "span": {
+            "page": 1,
+            "from": 1122,
+            "to": 1352
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Comprenderá una introduccion histórica, un tratado que abrace las leyes, reglas y consejos de mas importancia en el juego, un vocabulario alfabético de los términos técnicos del ajedrez, una coleccion de partidas tomadas principalmente del Análisis publicado por Philidor, y el poema que Gerónimo Vida escribió en el siglo xvi con el título de Scacchia, y que ha traducido con fidelidad y elegancia nuestro amigo D. Angel Gallifa.",
+          "span": {
+            "page": 1,
+            "from": 1354,
+            "to": 1784
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 1785
+      }
+    },
+    {
+      "id": "u-p2-e6b190f6",
+      "kind": "text",
+      "title": "XVI. Variantes del juego en algunos países",
+      "region": {
+        "notation": "algebraic-es"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "410dbc87cc7f802618f13a8fd88e6de0fc8c2acedd358e6c3e3b0191eec4d1a1",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "CAPITULO DECIMOSEXTO.",
+          "span": {
+            "page": 2,
+            "from": 0,
+            "to": 21
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "VARIANTES DEL JUEGO EN ALGUNOS PAISES.",
+          "span": {
+            "page": 2,
+            "from": 23,
+            "to": 61
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "1.ª En Viena se suelen hacer, para empezar, dos jugadas seguidas de peon por cada parte, lo cual reprueba Philidor.",
+          "span": {
+            "page": 2,
+            "from": 63,
+            "to": 178
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "2.ª En España se mueve el peon de la torre al enrocar con objeto de dar salida al rey; pero esto es, en rigor, jugar dos veces.",
+          "span": {
+            "page": 2,
+            "from": 180,
+            "to": 307
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "3.ª En unos puntos no puede hacerse mas de una dama con los peones; en otros, tantas como peones.",
+          "span": {
+            "page": 2,
+            "from": 309,
+            "to": 406
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "4.ª En algunos paises se usa el juego á la pierdegana, el peon encoñado, etc.; accidentes desconocidos en España.",
+          "span": {
+            "page": 2,
+            "from": 408,
+            "to": 521
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "5.ª En algunos círculos sale en cada partida el que ha ganado la anterior, en otros alternativamente, que parece ser lo mas justo: en España sale el que perdió.",
+          "span": {
+            "page": 2,
+            "from": 523,
+            "to": 683
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "6.ª En Francia, hácia mitad del siglo pasado, uno de los primeros jugadores inventó el quitarse la dama, tomando en cambio siete ú ocho peones para dar, como él decia, mayor novedad á las combinaciones.",
+          "span": {
+            "page": 2,
+            "from": 685,
+            "to": 887
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "7.ª El mate ciego es, en algunos círculos de Francia, partida ganada para el que lo dá; pero, en general, es medio ganada.",
+          "span": {
+            "page": 2,
+            "from": 889,
+            "to": 1011
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "8.ª En Strabeck, aldea de que se ha hablado en la Introduccion, los peones avanzan un solo paso, y llegados á dama, no lo son hasta dar tres saltos de alegría, de octavo á sexto, de sexto á cuarto y de cuarto á segundo escaque, advirtiendo que, mientras están en el octavo, no pueden ser comidos: el rey no enroca: los peones de las torres y de la dama avanzan dos pasos al empezar la partida, y la dama se coloca en su tercera casilla.",
+          "span": {
+            "page": 2,
+            "from": 1013,
+            "to": 1449
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "9.ª Segun Philidor, la manera antigua de enrocar, usada todavía en algunos puntos, permitia que las dos piezas de enroque eligiesen escaque entre los que comprendian ambas antes del enroque.",
+          "span": {
+            "page": 2,
+            "from": 1451,
+            "to": 1641
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "10. El enroque á la italiana es poner el rey en la casa de la torre y esta en la del alfil real.",
+          "span": {
+            "page": 2,
+            "from": 1643,
+            "to": 1739
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "11. Cuando el rey es ahogado, la partida queda tablas, segun ley del club de Philidor, conforme con varios autores y con el Calabrés (Lóndres 1656); pero en Francia la partida es un refait ó vuelta, y en Inglaterra el ahogado gana.",
+          "span": {
+            "page": 2,
+            "from": 1741,
+            "to": 1972
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "12. En España la costumbre ha hecho ley en cuanto á avisar el jaque á la reina, á no haberla perdido uno de los jugadores, ó tener en muy mal estado la partida.",
+          "span": {
+            "page": 2,
+            "from": 1974,
+            "to": 2134
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "13. En Italia y otros puntos no se prende al vuelo, esto es, no se concede la presa pasada ó passeprisse de los franceses. Así lo dice el Calabrés.",
+          "span": {
+            "page": 2,
+            "from": 2136,
+            "to": 2283
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "14. Hemos oido que, en Rusia, la reina junta á su movimiento el del caballo.",
+          "span": {
+            "page": 2,
+            "from": 2285,
+            "to": 2361
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 2,
+        "startOffset": 0,
+        "endPage": 2,
+        "endOffset": 2362
+      }
+    },
+    {
+      "id": "u-p3-eab81708",
+      "kind": "text",
+      "title": "XVII. Reglas de urbanidad",
+      "region": {
+        "notation": "algebraic-es"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "410dbc87cc7f802618f13a8fd88e6de0fc8c2acedd358e6c3e3b0191eec4d1a1",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "CAPÍTULO DECIMOSETIMO.",
+          "span": {
+            "page": 3,
+            "from": 0,
+            "to": 22
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "REGLAS DE URBANIDAD.",
+          "span": {
+            "page": 3,
+            "from": 24,
+            "to": 44
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "La suma importancia de este juego, el ser muy usual entre las personas de clase ó de esmerada educacion, su complicacion misma y el ser uno de los que mas vivamente interesan y mortifican el amor propio, le hacen tan delicado y rígido como ninguno. Estos son los motivos de que hayan de observarse en él ciertos principios de urbanidad que le pongan á cubierto de la grosería á que otros juegos ocasionan. Las reglas de urbanidad deben ser las siguientes:",
+          "span": {
+            "page": 3,
+            "from": 46,
+            "to": 501
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "El jugador de menos clase ó el de menos edad, debe ceder á su contrario la eleccion de color, teniéndose, aunque injustamente, por preferible el blanco.",
+          "span": {
+            "page": 3,
+            "from": 503,
+            "to": 655
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "A las damas es costumbre ceder el juego negro, dícese que porque contraste con sus manos.",
+          "span": {
+            "page": 3,
+            "from": 657,
+            "to": 746
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "A los cortos de vista tambien, para que perciban mejor el juego contrario.",
+          "span": {
+            "page": 3,
+            "from": 748,
+            "to": 822
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Para la salida, si no hay ventaja ó convenio, echa suertes el mas jóven ó menos caracterizado, tomando un peon de cada color en cada mano, para que el otro jugador toque una de ellas y salga si ha acertado con el peon de su color.",
+          "span": {
+            "page": 3,
+            "from": 824,
+            "to": 1054
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "A causa de la importancia que la reina tiene en el juego y del desnivel que se estableceria en una partida si por sorpresa se prendiere, suele, en España, dársele jaque aunque fuera de ley, obedeciendo en esto á un principio caballeresco.",
+          "span": {
+            "page": 3,
+            "from": 1056,
+            "to": 1294
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Aunque algunos establecen que salga en una partida el que ganó la anterior, es mas cortés verificar lo contrario.",
+          "span": {
+            "page": 3,
+            "from": 1296,
+            "to": 1409
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Debe usarse con mucho rigor la ley de pieza tocada, pieza jugada, y la de pieza jugada, pieza sentada; de este modo no se dá lugar á reclamaciones y se muestra un desinterés laudable.",
+          "span": {
+            "page": 3,
+            "from": 1411,
+            "to": 1594
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Debe procurarse jugar de memoria y no tener las piezas mas tiempo que el preciso bajo los dedos.",
+          "span": {
+            "page": 3,
+            "from": 1596,
+            "to": 1692
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Debe tenerse presente que este es el juego del silencio, y que ni se debe humillar al contrario con alusiones á sus jugadas ni á las propias, ni debe distraerse un jugador á conversaciones generales como en señal de suficiencia, ni, en general, debe hablarse sino lo preciso.",
+          "span": {
+            "page": 3,
+            "from": 1694,
+            "to": 1969
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Es de pésima educacion volcar las piezas sobre el tablero, ni en señal de despecho, ni en significacion de rendirse.",
+          "span": {
+            "page": 3,
+            "from": 1971,
+            "to": 2087
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Las conversaciones posteriores al juego, pero alusivas á él, deben ser muy atentas y llenas de deferencia hácia el contrario.",
+          "span": {
+            "page": 3,
+            "from": 2089,
+            "to": 2214
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 3,
+        "startOffset": 0,
+        "endPage": 3,
+        "endOffset": 2215
+      }
+    }
+  ]
+}

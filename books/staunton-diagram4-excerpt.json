@@ -1,0 +1,647 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "staunton-diagram4-excerpt",
+    "title": "The Chess-Player's Text Book",
+    "subtitle": "Extracto jugable: mates con rey y dama y rey y torre, diagramas 4–5",
+    "author": "Howard Staunton",
+    "year": 1849,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Chess-Player%27s_Text_Book/Chapter_7"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "position",
+      "title": "King and queen mate — Diagram No. 4",
+      "region": {
+        "notation": "descriptive-en",
+        "lang": "en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [
+        {
+          "id": "s0",
+          "start": {
+            "fen": "7k/8/8/6K1/8/8/8/6Q1 w - - 0 1"
+          },
+          "positionFrom": "diagram",
+          "moves": [
+            {
+              "san": "Kf6",
+              "src": "1. K. to his B.'s 6th.",
+              "span": {
+                "page": 1,
+                "from": 1676,
+                "to": 1699
+              }
+            },
+            {
+              "san": "Kh7",
+              "src": "1. K. to R.'s 2nd.",
+              "span": {
+                "page": 1,
+                "from": 1701,
+                "to": 1719
+              }
+            },
+            {
+              "san": "Qg7#",
+              "src": "2. Q. to K. Kt.'s 7th. Check-mate.",
+              "span": {
+                "page": 1,
+                "from": 1720,
+                "to": 1754
+              }
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Here we find (see the remarks on Notation, page 5) that the White King is at his Kt.'s 5th sq., the White Queen at King's Kt.'s sq., and the Black King at his Rook's sq. Now at this point an experienced player would see at a glance that Check-mate can be given in two moves, and would play first, King to his Bishop's 6th sq., and then, when the Black King moves to K. Rook's 2nd (the only square open to him) would move Queen to K. Kt.'s 7th sq., giving Check-mate : but the tyro, having an eye only to imprisoning the Black King, would perhaps play his King to Rook's 6th, instead of to Bishop's 6th sq., leaving the adverse King in the situation of Stale-mate. (See Stale-mate, page 10.)",
+          "span": {
+            "page": 1,
+            "from": 484,
+            "to": 1175
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "To accustom you to the notation, it may be well when, by the assistance of a Chess-playing friend, you thoroughly comprehend the method of effecting Check-mate with the King and Queen, for you to write out the above situation, with the solution, in the abbreviated form adopted by English writers on the game. They would stand thus :—",
+          "span": {
+            "page": 1,
+            "from": 1176,
+            "to": 1511
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "WHITE.Position | BLACK.\nK. at his Kt's 6th. | K. at his R.'s sq.\nQ. at K. Kt's sq. |",
+          "span": {
+            "page": 1,
+            "from": 1512,
+            "to": 1597
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "White to play first, and Check-mate[1] in two moves.",
+          "span": {
+            "page": 1,
+            "from": 1598,
+            "to": 1651
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1676,
+            "to": 1678
+          },
+          "text": "1."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1720,
+            "to": 1722
+          },
+          "text": "2."
+        }
+      ],
+      "readings": 1,
+      "status": "ok",
+      "flags": [
+        {
+          "kind": "other",
+          "rule": "agent-moves",
+          "note": "SAN/UCI written by the reader; checker replays, does not parse printed notation."
+        },
+        {
+          "kind": "other",
+          "rule": "agent-uncertain",
+          "note": "The diagram and prose place White King at g5, but the printed position table says his Kt's 6th (g6). Kept the diagram position as starting board; source disagreement unresolved."
+        }
+      ],
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 1755
+      }
+    },
+    {
+      "id": "u-p2-e6b190f6",
+      "kind": "position",
+      "title": "King and rook mate - Diagram No. 5",
+      "region": {
+        "notation": "descriptive-en",
+        "lang": "en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [
+        {
+          "id": "s0",
+          "start": {
+            "fen": "4k3/8/8/8/8/8/8/4K2R w - - 0 1"
+          },
+          "positionFrom": "diagram",
+          "moves": [
+            {
+              "san": "Rh7",
+              "src": "1. K. R. to his 7th.",
+              "span": {
+                "page": 2,
+                "from": 1067,
+                "to": 1087
+              }
+            },
+            {
+              "san": "Kf8",
+              "src": "1. K. to his B.'s sq.",
+              "span": {
+                "page": 2,
+                "from": 1318,
+                "to": 1339
+              }
+            },
+            {
+              "san": "Ke2",
+              "src": "2. K. to his 2nd.",
+              "span": {
+                "page": 2,
+                "from": 1433,
+                "to": 1450
+              }
+            },
+            {
+              "san": "Kg8",
+              "src": "2. K. to his Kt's sq.",
+              "span": {
+                "page": 2,
+                "from": 1636,
+                "to": 1657
+              }
+            },
+            {
+              "san": "Ra7",
+              "src": "3. R. to Q. R.'s 7th.",
+              "span": {
+                "page": 2,
+                "from": 1750,
+                "to": 1771
+              }
+            },
+            {
+              "san": "Kf8",
+              "src": "3. K. to K. B.'s sq.",
+              "span": {
+                "page": 2,
+                "from": 1774,
+                "to": 1794
+              }
+            },
+            {
+              "san": "Ke3",
+              "src": "4. K. to K.'s 3rd.",
+              "span": {
+                "page": 2,
+                "from": 1795,
+                "to": 1813
+              }
+            },
+            {
+              "san": "Ke8",
+              "src": "4. K to K's sq.",
+              "span": {
+                "page": 2,
+                "from": 1907,
+                "to": 1922
+              }
+            },
+            {
+              "san": "Ke4",
+              "src": "5. K. to K.'s 4th.",
+              "span": {
+                "page": 2,
+                "from": 1923,
+                "to": 1941
+              }
+            },
+            {
+              "san": "Kd8",
+              "src": "5. K to Q.'s sq.",
+              "span": {
+                "page": 2,
+                "from": 1944,
+                "to": 1960
+              }
+            },
+            {
+              "san": "Kd5",
+              "src": "6. K. to Q.'s 5th.",
+              "span": {
+                "page": 2,
+                "from": 1961,
+                "to": 1979
+              }
+            },
+            {
+              "san": "Kc8",
+              "src": "6. K. to Q. B.'s sq.",
+              "span": {
+                "page": 2,
+                "from": 1982,
+                "to": 2002
+              }
+            },
+            {
+              "san": "Kd6",
+              "src": "7. K. to Q.'s 6th.",
+              "span": {
+                "page": 2,
+                "from": 2003,
+                "to": 2021
+              }
+            },
+            {
+              "san": "Kb8",
+              "src": "7. K. to Q. Kt's sq.",
+              "span": {
+                "page": 2,
+                "from": 2024,
+                "to": 2044
+              }
+            },
+            {
+              "san": "Rh7",
+              "src": "8. R. to K. R.'s 7th.",
+              "span": {
+                "page": 2,
+                "from": 2124,
+                "to": 2145
+              }
+            },
+            {
+              "san": "Kc8",
+              "src": "8. K. to Q. B.'s sq.",
+              "span": {
+                "page": 2,
+                "from": 2148,
+                "to": 2168
+              }
+            },
+            {
+              "san": "Rg7",
+              "src": "9. R. to K. Kt.'s 7th.",
+              "span": {
+                "page": 2,
+                "from": 2169,
+                "to": 2191
+              }
+            },
+            {
+              "san": "Kb8",
+              "src": "9. K. to Q. Kt's sq.",
+              "span": {
+                "page": 2,
+                "from": 2377,
+                "to": 2397
+              }
+            },
+            {
+              "san": "Kc6",
+              "src": "10. K. to Q. B.'s 6th.",
+              "span": {
+                "page": 2,
+                "from": 2467,
+                "to": 2489
+              }
+            },
+            {
+              "san": "Ka8",
+              "src": "10. K. to R.'s sq.",
+              "span": {
+                "page": 2,
+                "from": 2492,
+                "to": 2510
+              }
+            },
+            {
+              "san": "Kb6",
+              "src": "11. K. to Q. Kt.'s 6th.",
+              "span": {
+                "page": 2,
+                "from": 2511,
+                "to": 2534
+              }
+            },
+            {
+              "san": "Kb8",
+              "src": "11. K. to Kt's sq.",
+              "span": {
+                "page": 2,
+                "from": 2537,
+                "to": 2555
+              }
+            },
+            {
+              "san": "Rg8#",
+              "src": "12. R to K. Kt.'s 8th. Check-mate.",
+              "span": {
+                "page": 2,
+                "from": 2626,
+                "to": 2660
+              }
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "This, like the preceding, is an easy Check-mate, and may be mastered in a very short time. In the most favourable position the single King can take up, he cannot protract the Check-mate beyond eighteen or nineteen moves.",
+          "span": {
+            "page": 2,
+            "from": 45,
+            "to": 265
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The annexed diagram. No. 5. and solution will show this plainly :—",
+          "span": {
+            "page": 2,
+            "from": 267,
+            "to": 333
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The position here, described in writing, would be given thus :—\n\nWHITE. | BLACK.\nK. at his sq. | K. at his sq.\nK. R. at his sq. |",
+          "span": {
+            "page": 2,
+            "from": 819,
+            "to": 948
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "And the system of play to be adopted for effecting the Check-mate most speedily is the following :—",
+          "span": {
+            "page": 2,
+            "from": 950,
+            "to": 1049
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 1,
+            "variation": "main"
+          },
+          "text": "(The object of this move, you will readily perceive, is to restrain the movements of the Black King to the extreme rank of squares; he would otherwise be enabled to march about the board, and delay the Check-mate considerably.)",
+          "span": {
+            "page": 2,
+            "from": 1088,
+            "to": 1315
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 2,
+            "variation": "main"
+          },
+          "text": "(He might move to Q.'s sq., but, as you will soon understand, that would hasten his defeat.)",
+          "span": {
+            "page": 2,
+            "from": 1340,
+            "to": 1432
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 3,
+            "variation": "main"
+          },
+          "text": "(Having so confined the adverse King that he can parade only backwards and forwards on the last rank of squares, you hasten to bring your King up to assist in giving the Check-mate.)",
+          "span": {
+            "page": 2,
+            "from": 1451,
+            "to": 1633
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 4,
+            "variation": "main"
+          },
+          "text": "(He gains a little time by this move, since you are compelled to save your Rook by flight.)",
+          "span": {
+            "page": 2,
+            "from": 1658,
+            "to": 1749
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 7,
+            "variation": "main"
+          },
+          "text": "(Your Rook being now secure for a few moves. you proceed to march forward with your King.)",
+          "span": {
+            "page": 2,
+            "from": 1814,
+            "to": 1904
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 14,
+            "variation": "main"
+          },
+          "text": "(His only hope of delay is by thus attacking the Rook, when he can reach him.)",
+          "span": {
+            "page": 2,
+            "from": 2045,
+            "to": 2123
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 17,
+            "variation": "main"
+          },
+          "text": "(This move of the Rook is indispensable. Check-mate can only be given when the Kings are facing each other, and you now compel Black to take up that position in three or four moves.)",
+          "span": {
+            "page": 2,
+            "from": 2192,
+            "to": 2374
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 18,
+            "variation": "main"
+          },
+          "text": "(If he moves opposite the White King, Check-mate follows next move.)",
+          "span": {
+            "page": 2,
+            "from": 2398,
+            "to": 2466
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 22,
+            "variation": "main"
+          },
+          "text": "(He is now obliged, having no other move, to face the opposing King.)",
+          "span": {
+            "page": 2,
+            "from": 2556,
+            "to": 2625
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1750,
+            "to": 1752
+          },
+          "text": "3."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1923,
+            "to": 1925
+          },
+          "text": "5."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1961,
+            "to": 1963
+          },
+          "text": "6."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 2124,
+            "to": 2126
+          },
+          "text": "8."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 2467,
+            "to": 2470
+          },
+          "text": "10."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 2626,
+            "to": 2629
+          },
+          "text": "12."
+        }
+      ],
+      "readings": 1,
+      "status": "ok",
+      "flags": [
+        {
+          "kind": "other",
+          "rule": "agent-moves",
+          "note": "SAN/UCI written by the reader; checker replays, does not parse printed notation."
+        }
+      ],
+      "source": {
+        "startPage": 2,
+        "startOffset": 0,
+        "endPage": 2,
+        "endOffset": 2660
+      }
+    }
+  ]
+}

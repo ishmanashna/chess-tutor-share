@@ -1,0 +1,492 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "lasker-common-sense-first-lecture",
+    "title": "Common Sense in Chess",
+    "subtitle": "Extracto jugable: prefacio e inicio de la primera lección",
+    "author": "Emanuel Lasker",
+    "year": 1910,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://archive.org/details/commonsenseinche00laskrich"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "text",
+      "title": "Preface",
+      "region": {
+        "notation": "descriptive-en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PREFACE.",
+          "span": {
+            "page": 1,
+            "from": 0,
+            "to": 8
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The following is an abstract of Twelve Lectures given before an audience of London chess players during the spring of 1895. It may be regarded as an attempt to deal with all parts of a game of chess by the aid of general principles. The principles laid down are deduced from considerations concerning the nature of Chess as a fight between two brains, and their conception is based on simple facts. Their practical working has been illustrated by positions adapted to the purpose, and likely to occur over the board.",
+          "span": {
+            "page": 1,
+            "from": 10,
+            "to": 526
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "It has been my aim to reduce the different rules in number as much as was compatible with clearness. They all, it will be found, have a remote likeness, and it would therefore not have been very difficult to reduce their number still more. Indeed they may ultimately be united in one single leading principle, which is the germ of the theory not only of Chess, but of any kind of fight. This principle is sufficiently indicated here, but it is so general in its conception, and the difficulty of expressing the whole compass of its meaning in definite terms so enormous, that I have not ventured to formulate it. In a future work, for which the present one shall pave the way, I hope to be able to illustrate the significance of that principle, and its capacity for showing facts in their right relation to one another.",
+          "span": {
+            "page": 1,
+            "from": 528,
+            "to": 1347
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "For that work I have also deferred the discussion of some points which require very nice differentiation, such as all questions relating to the manoeuvring of the King and the exchange of men.",
+          "span": {
+            "page": 1,
+            "from": 1349,
+            "to": 1541
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The games and positions given in this book are comparatively few, but they have been selected with care. I therefore would advise the student not to attempt to _read_ the matter only, but to _study_ it and sink some work into it. The rules deduced are, I believe, very plausible. This need not deceive the student, who will see their significance in a clearer light if he tries to be reasonably sceptical and exacting in the matter of proofs.",
+          "span": {
+            "page": 1,
+            "from": 1543,
+            "to": 1985
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "As regards the analytical notes about games or openings, I have tried to be short and to the point. Analytical detail is therefore not abundant, but I think, reliable. The method of enumerating _all_ the variations thought possible, or probable, has been laid aside, and in its place an analysis has been given, which makes use of both the consideration of the leading variations and general principles. The diction and style of the work are those of a lecturer. Feeling that I have not been able to make them as perfect as I should have desired, I must ask for the lenient judgment of the reader.",
+          "span": {
+            "page": 1,
+            "from": 1987,
+            "to": 2584
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "I take this opportunity for expressing my hearty thanks to Professor Villin Marmery for his kind assistance in looking over the proofs.",
+          "span": {
+            "page": 1,
+            "from": 2586,
+            "to": 2721
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "EMANUEL LASKER.",
+          "span": {
+            "page": 1,
+            "from": 2723,
+            "to": 2738
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 2740
+      }
+    },
+    {
+      "id": "u-p1-44b4573f",
+      "kind": "text",
+      "title": "Lecture 1: Introduction",
+      "region": {
+        "notation": "descriptive-en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Common Sense in Chess.\nNo. 1.",
+          "span": {
+            "page": 1,
+            "from": 2740,
+            "to": 2769
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Gentlemen,—It is customary to begin with definitions, but I am sure that all of you are so well acquainted with the essential parts of the history, the rules and the characteristics of Chess, that you will allow me to jump at once _in medias res_. Chess has been represented, or shall I say misrepresented, as a game—that is, a thing which could not well serve a serious purpose, solely created for the enjoyment of an empty hour. If it were a game only, Chess would never have survived the serious trials to which it has, during the long time of its existence, been often subjected. By some ardent enthusiasts Chess has been elevated into a science or an art. It is neither; but its principal characteristic seems to be—what human nature mostly delights in—a fight. Not a fight, indeed, such as would tickle the nerves of coarser natures, where blood flows and the blows delivered leave their visible traces on the bodies of the combatants, but a fight in which the scientific, the artistic, the purely intellectual element holds undivided sway. From this standpoint, a game of Chess becomes a harmonious whole, the outlines of which I will endeavor to describe to you in this course of lectures.",
+          "span": {
+            "page": 1,
+            "from": 2771,
+            "to": 3968
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The requisites in Chess are a board of sixty-four squares, and two bodies of men. We have, therefore, one great advantage over the general who is to lead an army into the field—we know where to find the enemy, and the strength at his disposal.",
+          "span": {
+            "page": 1,
+            "from": 3970,
+            "to": 4213
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "We have the gratifying knowledge that as far as material strength is concerned we shall be equal to our opponents. Nevertheless, our first step will be exactly analogous to that of a commander of an army. First of all we shall mobilize our troops, make them ready for action, try to seize the important lines and points which are yet wholly unoccupied. This proceeding will take, as a rule, no more than six moves, as we shall see later on. If we should neglect to do so, our opponent would avail himself of the opportunity thus given him, would quickly assail some vital point, and ere we could rally, the battle would be finished.",
+          "span": {
+            "page": 1,
+            "from": 4215,
+            "to": 4847
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Let me, in illustration of my assertions, go over some well known little games, in which mistake and the punishment thereof are clearly traceable.",
+          "span": {
+            "page": 1,
+            "from": 4849,
+            "to": 4995
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 2740,
+        "endPage": 1,
+        "endOffset": 4997
+      }
+    },
+    {
+      "id": "u-p1-42461295",
+      "kind": "game",
+      "title": "Lecture 1: First example",
+      "region": {
+        "notation": "descriptive-en",
+        "lang": "en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [
+        {
+          "id": "s0",
+          "start": {
+            "start": true
+          },
+          "positionFrom": "standard",
+          "moves": [
+            {
+              "san": "e4",
+              "src": "P—K4",
+              "span": {
+                "page": 1,
+                "from": 5016,
+                "to": 5020
+              }
+            },
+            {
+              "san": "e5",
+              "src": "P—K4",
+              "span": {
+                "page": 1,
+                "from": 5023,
+                "to": 5027
+              }
+            },
+            {
+              "san": "Nf3",
+              "src": "Kt—KB3",
+              "span": {
+                "page": 1,
+                "from": 5031,
+                "to": 5037
+              }
+            },
+            {
+              "san": "d6",
+              "src": "P—Q3",
+              "span": {
+                "page": 1,
+                "from": 5040,
+                "to": 5044
+              }
+            },
+            {
+              "san": "Bc4",
+              "src": "B—B4",
+              "span": {
+                "page": 1,
+                "from": 5048,
+                "to": 5052
+              }
+            },
+            {
+              "san": "h6",
+              "src": "P—KR3",
+              "span": {
+                "page": 1,
+                "from": 5055,
+                "to": 5060
+              }
+            },
+            {
+              "san": "Nc3",
+              "src": "Kt—QB3",
+              "span": {
+                "page": 1,
+                "from": 5379,
+                "to": 5385
+              }
+            },
+            {
+              "san": "Bg4",
+              "src": "B—Kt5",
+              "span": {
+                "page": 1,
+                "from": 5388,
+                "to": 5393
+              }
+            },
+            {
+              "san": "Nxe5",
+              "src": "Kt × P",
+              "span": {
+                "page": 1,
+                "from": 5467,
+                "to": 5473
+              }
+            },
+            {
+              "san": "Bxd1",
+              "src": "B × Q",
+              "span": {
+                "page": 1,
+                "from": 5476,
+                "to": 5481
+              }
+            },
+            {
+              "san": "Bxf7+",
+              "src": "B × P ch",
+              "span": {
+                "page": 1,
+                "from": 5485,
+                "to": 5493
+              }
+            },
+            {
+              "san": "Ke7",
+              "src": "K—K2",
+              "span": {
+                "page": 1,
+                "from": 5496,
+                "to": 5500
+              }
+            },
+            {
+              "san": "Nd5#",
+              "src": "Kt—Q5 checkmate",
+              "span": {
+                "page": 1,
+                "from": 5504,
+                "to": 5519
+              }
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 6,
+            "variation": "main"
+          },
+          "text": "So far, with the exception of the last move, Black has played quite well. He has opened lines for his two Bishops and the Queen, and now should bring out his QKt to B3. Instead of that, afraid of some premature attack, he quite unnecessarily makes a move that does not give additional force to any of his pieces.",
+          "span": {
+            "page": 1,
+            "from": 5062,
+            "to": 5374
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 8,
+            "variation": "main"
+          },
+          "text": "A mistake. The Knights should be first developed, then the Bishops.",
+          "span": {
+            "page": 1,
+            "from": 5395,
+            "to": 5462
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 5013,
+            "to": 5015
+          },
+          "text": "1."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 5028,
+            "to": 5030
+          },
+          "text": "2."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 5045,
+            "to": 5047
+          },
+          "text": "3."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 5376,
+            "to": 5378
+          },
+          "text": "4."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 5464,
+            "to": 5466
+          },
+          "text": "5."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 5482,
+            "to": 5484
+          },
+          "text": "6."
+        }
+      ],
+      "readings": 1,
+      "status": "ok",
+      "flags": [
+        {
+          "kind": "other",
+          "rule": "agent-moves",
+          "note": "SAN/UCI written by the reader; checker replays, does not parse printed notation."
+        }
+      ],
+      "result": "1-0",
+      "source": {
+        "startPage": 1,
+        "startOffset": 4997,
+        "endPage": 1,
+        "endOffset": 5520
+      }
+    }
+  ]
+}

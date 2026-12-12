@@ -1,0 +1,1485 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "willis-automaton-chess-player-1821",
+    "title": "An Attempt to Analyse the Automaton Chess Player",
+    "subtitle": "Texto completo · sin partidas enlazadas",
+    "author": "Robert Willis",
+    "year": 1821,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "gutenberg": 61410,
+      "sourceUrl": "https://www.gutenberg.org/ebooks/61410"
+    },
+    "pipeline": {
+      "version": "prose-transcript-1",
+      "profileHash": "e725092256db5cdef0821c0c50f08a95e14b099cb26562107c230ac183f34218",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "text",
+      "title": "Title pages",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "e725092256db5cdef0821c0c50f08a95e14b099cb26562107c230ac183f34218",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "AN ATTEMPT TO ANALYSE\n                                  THE\n                        AUTOMATON CHESS PLAYER.",
+          "span": {
+            "page": 1,
+            "from": 25,
+            "to": 132
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "HOWLETT and BRIMMER,\n                   Printers, 10, Frith Street, Soho.",
+          "span": {
+            "page": 1,
+            "from": 161,
+            "to": 234
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 1. To face the Title. Fig. 1._]",
+          "span": {
+            "page": 1,
+            "from": 236,
+            "to": 289
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Fig. 2._",
+          "span": {
+            "page": 1,
+            "from": 291,
+            "to": 315
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Drawn on Stone by the Author. Printed by C. Hullmandel._]",
+          "span": {
+            "page": 1,
+            "from": 317,
+            "to": 375
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "AN ATTEMPT TO ANALYSE\n                                  THE\n                        AUTOMATON CHESS PLAYER,\n                                   OF\n                            MR. DE KEMPELEN.",
+          "span": {
+            "page": 1,
+            "from": 402,
+            "to": 592
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "WITH AN EASY METHOD OF IMITATING THE MOVEMENTS OF THAT\n                           CELEBRATED FIGURE.",
+          "span": {
+            "page": 1,
+            "from": 603,
+            "to": 703
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "ILLUSTRATED BY ORIGINAL DRAWINGS.",
+          "span": {
+            "page": 1,
+            "from": 724,
+            "to": 757
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "TO WHICH IS ADDED, A COPIOUS COLLECTION OF\n                           THE KNIGHT’S MOVES\n                         OVER THE CHESS BOARD.",
+          "span": {
+            "page": 1,
+            "from": 774,
+            "to": 909
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_LONDON_:\n                         PRINTED FOR J. BOOTH,\n                      DUKE STREET, PORTLAND PLACE.\n                                 1821.",
+          "span": {
+            "page": 1,
+            "from": 942,
+            "to": 1088
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Mine eyes are made the fools o’ the other senses.\n                                            SHAKSPEARE.",
+          "span": {
+            "page": 1,
+            "from": 1096,
+            "to": 1201
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "I had not thought to have unlockt my lips\n      In this unhallowed air, but that this juggler\n      Would think to charm my judgment, as mine eyes.\n                                              MILTON.",
+          "span": {
+            "page": 1,
+            "from": 1209,
+            "to": 1410
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 1415
+      }
+    },
+    {
+      "id": "u-p1-75903f2a",
+      "kind": "text",
+      "title": "How the machine worked",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "e725092256db5cdef0821c0c50f08a95e14b099cb26562107c230ac183f34218",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "AN ATTEMPT TO ANALYSE, &c.",
+          "span": {
+            "page": 1,
+            "from": 1415,
+            "to": 1441
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The Automaton Chess Player was first introduced into England by Mr. de\nKempelen, its inventer, about the year 1783. It was brought again into\nthis country two years ago, and exhibited under the direction of a very\ningenious gentleman, Mr. Maelzel.",
+          "span": {
+            "page": 1,
+            "from": 1444,
+            "to": 1691
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The annexed drawings, (plate 1, figs. 1 and 2,) represent the general\nappearance of the machine. It runs on castors, and is either seen\non the floor when the doors of the apartment are thrown open, or is\nwheeled into the room at the commencement of the exhibition.",
+          "span": {
+            "page": 1,
+            "from": 1693,
+            "to": 1957
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The exhibiter, in order to shew the mechanism, as he informs the\nspectators, unlocks the door (A, fig. 1.) of the chest, which exposes\nto view a small cupboard, lined with black or dark coloured cloth, and\ncontaining different pieces of machinery, which seem to occupy the\nwhole space. He next opens the door (B, fig. 2.) at the back of the\nsame cupboard, and, holding a lighted candle at the opening, still\nfurther exposes the machinery within. The candle being withdrawn, the\ndoor (B) is then locked. The drawer (G G, fig. 1.) in the front of the\nchest is next opened, and a set of chess men, a small box of counters,\nand a cushion for the support of the Automaton’s arm, are taken out\nof it. The exhibiter now opens the two front doors (C C, fig. 1.) of\nthe large cupboard, and the back door (D, fig. 2.) of the same, and\napplies a candle as in the former case. This cupboard is lined with\ncloth like the other, but it contains only a few pieces of machinery.\nThe chest is now wheeled round, the garments of the figure are lifted\nup, and the door (E, fig. 2,) in the trunk, and another (F,) in the\nthigh, are opened. But it must be observed that the doors (B and D) are\nclosed. The circumstance is mentioned, because Mr. de Windisch, in his\nletters on this subject, has a passage which would seem to imply that\nMr. Maelzel’s mode of exhibiting the interior differs from that which\nMr. de Kempelen employed. ",
+          "span": {
+            "page": 1,
+            "from": 1959,
+            "to": 3369
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "“But do not imagine,” says De Windisch, “like\nmany others, that the inventer shuts one door as he opens another;\nthe entire Automaton is seen at the same time uncovered, his garments\nturned up, and the drawer opened, as well as all the doors of the\nchest.”",
+          "span": {
+            "page": 1,
+            "from": 3369,
+            "to": 3625
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Now a reference to De Kempelen’s second drawing, published by Mechel,\nand annexed to De Windisch’s letters, will shew that, when the chest\nwas turned round, the doors (B and D) were actually closed, as they\nalways have been under the direction of Mr. Maelzel. In the chest of\nthe latter gentleman, indeed, the doors in question are suspended by\nhinges attached to the upper part, (as in fig. 2), and consequently\nclose by their own gravity. But the fact is, that the exhibiter never\nfails to lock them, though he leaves the keys in one of the locks. The\nother doors are allowed to swing about whilst the chest is wheeled\nround.",
+          "span": {
+            "page": 1,
+            "from": 3627,
+            "to": 4254
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The chest is now restored to its former position on the floor; the\ndoors in front, and the drawer, are closed and locked; and the\nexhibiter, after he has occupied some time at the back of the chest, in\napparently adjusting the machinery, removes the pipe from the hand of\nthe figure, winds up the works, and the Automaton begins to move.",
+          "span": {
+            "page": 1,
+            "from": 4256,
+            "to": 4593
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "These movements, resulting as they appear to do, from mere mechanism,\nyet strongly impressed with the distinctive character of an intellectual\nguidance, have excited the admiration of the curious during a period\nlittle short of forty years. In that time various conjectures have\nbeen offered to the world as solutions of the problem; but no one, as\nfar as I know, have attempted to imitate the movements, it is fair to\nconclude, either that the means proposed are inadequate to the end, or\nthat the description of them is too imperfect to enable a workman to\ncomplete the machinery.",
+          "span": {
+            "page": 1,
+            "from": 4595,
+            "to": 5177
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Automata may be divided into three classes—the simple—the compound—and\nthe spurious.",
+          "span": {
+            "page": 1,
+            "from": 5179,
+            "to": 5263
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The first class comprises those insulated Automata whose movements\nresult from mechanism alone; by the aid of which they perform certain\nactions, and continue them, so long as the moving force is kept in an\nactive state.",
+          "span": {
+            "page": 1,
+            "from": 5265,
+            "to": 5485
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The second class includes those Automata, which, like the former, are\nmoved by machinery; but, possessing at the same time a communication,\nnot immediately apparent, with human agency, are enabled to change the\nregular order and succession of their movements, according to existing\ncircumstances; and hence, in some measure, to assume the character of\nliving beings.",
+          "span": {
+            "page": 1,
+            "from": 5487,
+            "to": 5853
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The third class contains those Automata which, under the semblance only\nof mechanism, are wholly directed and controlled by a concealed human\nagent.",
+          "span": {
+            "page": 1,
+            "from": 5855,
+            "to": 6003
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The phenomena of the Chess Player are inconsistent with the effects\nof mere mechanism; for, however great and surprising the powers of\nmechanism may be, the movements that spring from it, are necessarily\nlimited and uniform: it cannot usurp and exercise the faculties of\nmind; it cannot be made to vary its operations, so as to meet the\never-varying circumstances of a game of chess. This is the province of\nintellect alone; and the Chess Player must consequently relinquish all\nclaim to be admitted into the first division. Let us examine its title\nto be ranked in the second class.",
+          "span": {
+            "page": 1,
+            "from": 6005,
+            "to": 6588
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "*       *       *       *       *",
+          "span": {
+            "page": 1,
+            "from": 6597,
+            "to": 6630
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The chess board contains sixty-four squares, and in order to execute\nthe movements of the Chess Player, distinct trains of machinery must be\nformed, which shall be capable, when set in motion, of conveying the\nhand of the Automaton to each, and to any, of these several squares.\nHaving arrived at a square, and taken up a chess man, it will be\nrequisite, either to withdraw the hand towards the side, and without\nthe limits of the board, for the purpose of letting drop the chess man\nthere, and thence to proceed to another square, and remove a chess man\nto a third square; or it may be required to pass at once from the first\nsquare to any other on the board, and there to deposit the man. These\nmovements must be promptly performed, and repeated as often as the\ncircumstances of the game may call for them.",
+          "span": {
+            "page": 1,
+            "from": 6632,
+            "to": 7440
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Setting aside a great variety of minor details, it will be evident\nto any person, even slightly acquainted with mechanics, that the\nexecution of these movements, so extensive, so complicated, and so\nvariable, would be attended with difficulties almost insurmountable;\nbut we will suppose for a moment that these obstacles are overcome;\nlet it be conceded that a machine has been constructed so perfect,\nthat, on giving motion to the respective trains, the required movement\nshall be instantly performed. What then? The main object will be\nstill unattained! Where is the intelligence and the “promethean heat”\nthat can animate the Automaton and direct its operations? Not only\nmust an intellectual agent be provided, but between such an agent\nand his deputy, the Automaton, a direct communication must be formed\nand preserved, liable to no interruption, and yet so secret that the\npenetrating eye of the most inquisitive observer may not be able to\ndetect it. Till this be done, the Chess Player’s title to be admitted\ninto the second division will, at any rate, continue in abeyance.",
+          "span": {
+            "page": 1,
+            "from": 7442,
+            "to": 8525
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "I am aware that on this part of the subject conjecture has been busy,\nand different plans have been devised for the maintenance of the\nintercourse alluded to. The task has been imposed on the exhibiter of\nthe machine, he being the only person on whom it could devolve with\neven a shadow of probability; and to effect his purpose it has been\nsuggested that he might touch certain springs, or pull “a wire not\nmuch thicker than a hair,” or be furnished with a powerful magnet. But\nsuch conjectures are unworthy of serious refutation; for besides the\nuncertainty and constant liability to interruption of such modes of\ncommunication, they are actually at variance with the uniform conduct\nof the exhibiter. Whoever has witnessed the exhibition will have seen\nthat the exhibiter is not confined to a particular spot in the room,\nbut, on the contrary, that he is frequently, during the progress of the\ngame, at a distance from the chest, far beyond the sphere of influence\nof any of these proposed modes; and if, at such times, the Automaton\ncan move a single joint, it is proof decisive that its action springs\nfrom another source.",
+          "span": {
+            "page": 1,
+            "from": 8527,
+            "to": 9654
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Having now shewn how difficult, and perhaps impossible, it would be to\nexecute the movements of the Chess Player by mechanism, and maintain,\nat the same time, a communication with the agent, who would be required\nto give life, as it were, and intelligence to the operations, it\nbecomes necessary to inquire whether the prevailing opinion, which\nattributes these movements to machinery, be, or be not, established\nin fact; for, if this opinion should be found, on examination, to\noriginate merely in the artful management and display of some parts of\nthe apparatus, and to rest on no solid basis, there would be no longer\nany embarrassment in appreciating the real value of the Chess Player,\nnor in apportioning a proper station for it, considered as a work of\nart.",
+          "span": {
+            "page": 1,
+            "from": 9656,
+            "to": 10420
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "At the commencement of the exhibition the spectators are gratuitously\nmade acquainted with the interior of the chest, which is divided into\ntwo unequal compartments, and occupied by pieces of machinery, so\narranged, as apparently to render the concealment of any human being\nimpossible. When the movements of the Automaton begin, the beholders,\nin the first moments of surprise, and in the absence of any ostensible\nliving cause, very naturally refer the effect to the mechanism, which\nhas been exhibited; and with likelihood enough, for the movements\nimmediately follow the familiar action and well known sound of winding\nup clockwork, and are moreover very skillfully accompanied by the\ngrating noise of moving wheels. But, these indications excepted,\nwhere is the evidence that the machinery moves, or that the slightest\ninfluence is exerted by it on the arm of the Automaton? The whole is\nexcluded from view, and a moment’s reflection will convince any one\nthat no stress can be laid on the winding up, nor on the accompanying\nsounds, which are imitable in various ways.",
+          "span": {
+            "page": 1,
+            "from": 10422,
+            "to": 11496
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "If, however, no proof can be given of the actual movement of the\nmachinery, the following considerations will tend to shew that it\nremains quiescent, and is probably not formed for motion.",
+          "span": {
+            "page": 1,
+            "from": 11498,
+            "to": 11686
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "An artist, whose talents had enabled him to contrive machinery capable\nof executing the varied and extensive movements displayed by the\nAutomaton, would surely be desirous of laying open to view as much of\nthe mechanism of his contrivance, while in actual motion, as he could\ndo, consistently with the reservation of his secret; if for no other\nreason, at least to convince the lookers-on that deception formed no\npart of his plan. Now it cannot be reasonably urged, in vindication\nof the inventer’s forbearance, in the instance of the Chess Player,\nthat even a glance at any part of the machinery in motion would betray\nthe secret; for a question will immediately arise, Why then is the\nmachinery at rest so freely exposed? On that score no apprehension\nseems to be entertained; the chest is ostentatiously opened, and the\nsemblance, at least, of wheels, and pullies, and levers, is submitted\nto inspection without reserve: but when their reality should appear,\nand their connection with the Automaton be made manifest, the doors\nare carefully closed, and the spectators are required to pay large\ndrafts on their credulity, without any means of further examination.\nThe glaring contradiction between eager display on the one hand, and\nstudied concealment on the other, can only be reconciled by considering\nthe exhibition of the mechanism as a mere stratagem, calculated to\ndistract the attention, and mislead the judgment, of the spectators.",
+          "span": {
+            "page": 1,
+            "from": 11688,
+            "to": 13131
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The truth of this opinion receives additional support from the regular\nand undeviating mode of disclosing the interior of the chest. If the\nmechanism were the real object in view, the whole being quiescent, it\nwould be matter of indifference which part was first laid open; and\naccident alone, unless powerful reasons operated against it, would lead\noccasionally to some variation. But no variation has ever been observed\nto take place. One uniform order, or routine, is strictly adhered to,\nand this circumstance alone is sufficient to awaken suspicion, for it\nshews plainly that more is intended by the disclosure than is permitted\nto meet the eye.",
+          "span": {
+            "page": 1,
+            "from": 13133,
+            "to": 13783
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "It has already been suggested, that little stress could be laid on the\nwinding up: indeed the simple act of turning round a key or winder\ncan offer no argument in proof of the efficiency of the machinery,\nunless at the same time it could be shewn that the key, in turning,\neither acted upon a spring, or pulled up a weight, for the purpose of\ngiving motion to the machinery in question. But unluckily for the Chess\nPlayer, the phenomena afford positive proof that the axis turned by the\nkey is quite free, and unconnected, either with a spring, or a weight,\nor any system of machinery.",
+          "span": {
+            "page": 1,
+            "from": 13785,
+            "to": 14370
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In all machines requiring to be wound up, two consequences are\ninseparable from their construction: the first is, that, in winding up\nthe machinery, the key is limited in the number of its revolutions;\nand the second is, that some relative proportion must be constantly\nmaintained betwixt the winding up and the work performed, in order to\nenable the machine to continue its movements. Now these results are\nnot observable in the Chess Player; for the Automaton will sometimes\nexecute sixty-three moves with only one winding up; at other times\nthe exhibiter has been observed to repeat the winding up after seven\nmoves, and even three moves; and once, probably from inadvertence,\nwithout the intervention of a single move; whilst, in every instance\nand the circumstance, though trifling, calls for particular attention,\n(for, in these matters, be it remembered, “trifles light as air, are\nconfirmations strong,”) the key appeared to perform the same number of\nrevolutions; evincing thereby, that the revolving axis was unconnected\nwith machinery, except, perhaps, a ratchet-wheel and click, or some\nsimilar apparatus, to enable it to produce the necessary sounds,\nconsequently that the key, like that of a child’s watch, might be\nturned, whenever the purposes of the exhibition seemed to require it.",
+          "span": {
+            "page": 1,
+            "from": 14372,
+            "to": 15671
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "*       *       *       *       *",
+          "span": {
+            "page": 1,
+            "from": 15680,
+            "to": 15713
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "I shall now pass on to the third division, and point out a method by\nwhich any person, well skilled in the game, and not exceeding the\nordinary bulk or stature, may secretly animate the Automaton, and\nsuccessfully imitate the movements of Mr. De Kempelen’s Chess Player.",
+          "span": {
+            "page": 1,
+            "from": 15715,
+            "to": 15985
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The general plan and dimensions of the chest will be understood by\ninspecting the plates, but some particulars, relative to the interior,\nwill require further explanation.",
+          "span": {
+            "page": 1,
+            "from": 15987,
+            "to": 16158
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The drawer (GG, plate 5,) when closed, does not reach to the back of\nthe chest; it leaves a space (O) behind it, about 1 foot 2 inches\nbroad, 8 inches high, and 3 feet 11 inches long. This space is never\nexposed to view.",
+          "span": {
+            "page": 1,
+            "from": 16160,
+            "to": 16380
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The small cupboard is divided into two parts by the door or screen (I,\nfig. 6,) which is moveable on a hinge, and is so contrived that when B\nis closed, this screen may be closed also. The machinery (H) occupies\nthe whole of the front division as far as I; the hinder division is\nnearly empty, and communicates with the space behind the drawer, the\nfloor of this division being removed.",
+          "span": {
+            "page": 1,
+            "from": 16382,
+            "to": 16768
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The back of the great cupboard is double, and the part (P Q,) to which\nthe quadrants, &c. are attached, moves on a joint (Q), at the upper\npart, and forms, when raised, an opening (S) between the two cupboards,\nby carrying with it part of the partition (R), which is composed of\ncloth stretched tight. Fig. 10 shews the false back closed. Fig. 11\nshews the same raised, forming the opening (S) between the chambers.",
+          "span": {
+            "page": 1,
+            "from": 16770,
+            "to": 17185
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "When the trunk of the figure is exposed by lifting up the dress, it\nwill be seen that a great part of it is occupied by an inner trunk (N),\nwhich passes off towards the back in the form of an arch, (fig. 2), and\nconceals a portion of the interior from the view of the spectators.\nThis inner trunk opens to the chest by an aperture (T, fig. 9), about 1\nfoot 3 inches high, by 1 foot broad.",
+          "span": {
+            "page": 1,
+            "from": 17187,
+            "to": 17575
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "When the false back is raised, the two chambers, the trunk, and the\nspace behind the drawer, are all connected together.",
+          "span": {
+            "page": 1,
+            "from": 17577,
+            "to": 17697
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The player may be introduced into the chest through the sliding panel\n(U, fig. 6), at the end. He will then elevate the false back of the\nlarge cupboard, and assume the position represented by the dotted\nlines in figs. 3 and 4. Every thing being thus prepared, “the charm’s\nwound up,” and the exhibiter may begin his operations by opening the\ndoor (A). From the crowded and very ingenious disposition of the\nmachinery in this cupboard, the eye is unable to penetrate far beyond\nthe opening, and the spectator is led to conclude that the whole space\nis occupied with a similar apparatus. This illusion is strengthened\nand confirmed by observing the glimmering light which plays among the\nintricacies of the machinery, and occasionally meets the eye, when the\nlighted candle is held at the door (B). A fact, too, is ascertained,\nwhich is equally satisfactory, though indeed for opposite reasons,\nto the spectator and the exhibiter, viz. that no opake body of any\nmagnitude is interposed between the light and the spectator’s eye.\nThe door (B) must now be locked, and the screen (I) closed, which\nbeing done at the moment the light is withdrawn, will wholly escape\nobservation.",
+          "span": {
+            "page": 1,
+            "from": 17699,
+            "to": 18873
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "It has already been mentioned, that the door (B), from its\nconstruction, closes by its own weight; but as the player’s head will\npresently be very near it, the secret would be endangered, if, in\nturning round the chest, this door were, by any accident, to fly open;\nit becomes necessary, therefore, “to make assurance double sure,” and\nturn the key. If the circumstance should be observed, it will probably\nbe considered as accidental, the keys being immediately wanted for the\nother locks.",
+          "span": {
+            "page": 1,
+            "from": 18875,
+            "to": 19365
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The opening (B) being once secured, and the screen (I) closed, the\nsuccess of the experiment may be deemed complete. The secret is no\nlonger exposed to hazard; and the exhibiter is at liberty to shape his\nconduct in any way, he may think, most likely to secure the confidence\nof the spectators, and lead them insensibly from the main object of\npursuit. The door (A) may be safely left open; and this will tend to\nconfirm the opinion, which the spectators probably formed on viewing\nthe candle through this cupboard, that no person was concealed within\nit: it will further assure them that nothing can pass in the interior\nwithout their knowledge, so long as this door continues open.",
+          "span": {
+            "page": 1,
+            "from": 19367,
+            "to": 20050
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The drawer stands next in the order of succession: it is opened,\n_apparently_, for the purpose of taking out the chess men, cushion, &c.\nbut _really_ to allow time for the player to change his position, (see\nfig. 5.) and to replace the false back and the partition, preparatory\nto the opening of the great cupboard.",
+          "span": {
+            "page": 1,
+            "from": 20052,
+            "to": 20367
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The machinery is so thinly scattered over this cupboard, that the eye\nsurveys the whole space at one glance, and it might seem unnecessary\nto open a door at the back, and to hold a lighted candle there, as in\nthe former instance; but the artifice is dictated by sound policy,\nwhich teaches that the exhibiter cannot be too assiduous in affording\nfacilities to explore every corner and recess, which, he well knows,\ncontain nothing that he is desirous of concealing.",
+          "span": {
+            "page": 1,
+            "from": 20369,
+            "to": 20834
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The chest may now be wheeled round for the purpose of shewing the trunk\nof the figure; leaving, however, the front doors of the great chamber\nopen. The bunch of keys, too, should be suffered to remain in the door\n(D); for the apparent carelessness of such a proceeding will serve\nto allay any suspicion, which the circumstance of locking the door\n(B) might have excited, more especially as the two doors resemble one\nanother in point of construction.",
+          "span": {
+            "page": 1,
+            "from": 20836,
+            "to": 21286
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "When the drapery has been lifted up, and the doors in the trunk and\nthigh opened, the chest may be returned to its former situation, and\nthe doors be closed. In the mean-time the player should withdraw his\nlegs from behind the drawer, as he will not so easily effect this\nmovement after the drawer has been pushed in.",
+          "span": {
+            "page": 1,
+            "from": 21288,
+            "to": 21605
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Here let us pause awhile, and compare the real state of the chest\nat this time, with the impression which, at a similar period of an\nexhibition of the Chess Player, has generally been left on the minds\nof the spectators; the bulk of whom have concluded that each part of\nthe chest had been successively exposed; and that the whole was at that\ntime open to inspection: whereas, on the contrary, it is evident that\nsome parts had been entirely withheld from view, others but obscurely\nshewn, and that nearly half of the chest was then excluded from their\nsight. Hence we learn how easily, in matters of this sort, the judgment\nmay be led astray by an artful combination of circumstances, each\nassisting the other towards the attainment of one object.",
+          "span": {
+            "page": 1,
+            "from": 21607,
+            "to": 22355
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "When the doors in front have been closed, the exhibiter may occupy as\nmuch time, as he finds necessary, in apparently adjusting the machinery\nat the back, whilst the player is taking the position described\nin figs. 7 and 8. In this position he will find no difficulty in\nexecuting every movement required of the Automaton: his head being\nabove the table, he will see the chess board through the waistcoat,\nas easily as through a veil; and his left hand extending beyond the\nelbow of the figure, he will be enabled to guide its hand to any part\nof the board, and to take up and let go a chess man with no other\n“delicate mechanism” than a string communicating with the fingers. His\nright hand being within the chest, may serve to keep in motion the\ncontrivance for producing the noise, which is heard during the moves,\nand to perform the other tricks of moving the head, tapping on the\nchest, &c.",
+          "span": {
+            "page": 1,
+            "from": 22357,
+            "to": 23252
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In order to facilitate the introduction of the player’s left arm into\nthe arm of the figure, the elbow of the latter is obliged to be drawn\nbackwards; and to account for, and conceal, this strained attitude, a\npipe is ingeniously placed in the Automaton’s hand. This pipe must not\nbe removed till the other arrangements are completed.",
+          "span": {
+            "page": 1,
+            "from": 23254,
+            "to": 23588
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "When all is ready, and the pipe removed, the exhibiter may turn round\nthe winder, or key, to give the impression to the spectators of\nwinding up a spring, or weight, and to serve as a signal to the player\nto set the head of the Automaton in motion.",
+          "span": {
+            "page": 1,
+            "from": 23590,
+            "to": 23838
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The above process is simple, feasible, and effective; shewing\nindisputably that the phenomena may be produced without the aid of\nmachinery, and thereby rendering it probable that the Chess Player\nbelongs in reality to the third class of Automata, and derives its\nmerit solely from the very ingenious mode by which the concealment of a\nliving agent is effected.",
+          "span": {
+            "page": 1,
+            "from": 23840,
+            "to": 24200
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In conducting this analysis, the author disclaims even the slightest\nwish or intention to depreciate, or detract from, the real merits of\nMr. De Kempelen: those merits have long since received the stamp of\npublic approbation; indeed, a more than ordinary share of skill and\ningenuity must have fallen to his lot, who could imagine and execute a\nmachine (it matters not by what means the phenomena are brought about)\nwhich has never failed to delight the spectators, by exciting and\nmaintaining, above all other contrivances of the kind, that pleasing\ndelusion in the mind, which the Roman poet has so happily denominated\n“_Mentis gratissimus error_.”",
+          "span": {
+            "page": 1,
+            "from": 24202,
+            "to": 24852
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_December, 1820._",
+          "span": {
+            "page": 1,
+            "from": 24858,
+            "to": 24875
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 1415,
+        "endPage": 1,
+        "endOffset": 24880
+      }
+    },
+    {
+      "id": "u-p1-63e5d1e8",
+      "kind": "text",
+      "title": "Explanation and drawings",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "e725092256db5cdef0821c0c50f08a95e14b099cb26562107c230ac183f34218",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "EXPLANATION OF THE PLATES.",
+          "span": {
+            "page": 1,
+            "from": 24897,
+            "to": 24923
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PLATE I.\n    Fig. 1.   A perspective view of the Automaton, seen in\n                front, with all the doors thrown open.\n    Fig. 2.   An elevation of the back of the Automaton.",
+          "span": {
+            "page": 1,
+            "from": 24952,
+            "to": 25131
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PLATE II.\n    Fig. 3.   An elevation of the front of the chest, the\n                dotted lines representing the player in\n                the first position.\n    Fig. 4.   A side elevation, shewing the player in the\n                same position.",
+          "span": {
+            "page": 1,
+            "from": 25158,
+            "to": 25406
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PLATE III.\n    Fig. 5.   A front elevation, shewing the second position.\n    Fig. 6.   An horizontal section through the line WW. fig. 5.",
+          "span": {
+            "page": 1,
+            "from": 25433,
+            "to": 25570
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PLATE IV.\n    Fig. 7.   A front elevation, shewing the third position.\n    Fig. 8.   A side elevation of the same position.",
+          "span": {
+            "page": 1,
+            "from": 25597,
+            "to": 25720
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PLATE V.\n    Fig. 9.   A vertical section through the line XX, fig. 8.\n    Fig. 10.  A vertical section through the line YY, fig. 7,\n                shewing the false back closed.\n    Fig. 11. A similar section, shewing the false back raised.",
+          "span": {
+            "page": 1,
+            "from": 25748,
+            "to": 25990
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "THE FOLLOWING LETTERS OF REFERENCE ARE\n                    EMPLOYED IN ALL THE PLATES.",
+          "span": {
+            "page": 1,
+            "from": 26008,
+            "to": 26094
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "A    Front door of the small cupboard.\n    B    Back door of ditto.\n    CC   Front doors of the large cupboard.\n    D    Back door of ditto.\n    E    Door in the trunk.\n    F    Door in the thigh.\n    GG   The drawer.\n    H    Machinery in front of the small cupboard.\n    I    Screen behind the machinery.\n    K    Opening caused by the removal of part of the\n           floor of the small cupboard.\n    L    A box which serves to conceal an opening in the\n           floor of the large cupboard, made to facilitate\n           the first position; and which also serves as a\n           seat for the player in the third position.\n    M    A similar box to receive the toes of the player in\n           the first position.\n    N    The inner chest, filling up part of the trunk.\n    O    The space behind the drawer.\n    PQ   The false back, turning on a joint at Q.\n    R    Part of the partition formed of cloth stretched\n           tight, which is carried up by the false back,\n           to form the opening between the chambers.\n    S    The opening between the chambers.\n    T    The opening connecting the trunk and chest,\n           which is partly concealed by the false back.\n    U    Panel which is slipped aside to admit the player.",
+          "span": {
+            "page": 1,
+            "from": 26100,
+            "to": 27341
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 2. Fig. 3._]",
+          "span": {
+            "page": 1,
+            "from": 27343,
+            "to": 27377
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Fig. 4._",
+          "span": {
+            "page": 1,
+            "from": 27379,
+            "to": 27403
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Drawn on Stone by the Author. Printed by C. Hullmandel_.]",
+          "span": {
+            "page": 1,
+            "from": 27405,
+            "to": 27463
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 3. Fig. 5._]",
+          "span": {
+            "page": 1,
+            "from": 27465,
+            "to": 27499
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Fig. 6._",
+          "span": {
+            "page": 1,
+            "from": 27501,
+            "to": 27525
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Drawn on Stone by the Author. Printed by C. Hullmandel._]",
+          "span": {
+            "page": 1,
+            "from": 27527,
+            "to": 27585
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 4. Fig. 7._]",
+          "span": {
+            "page": 1,
+            "from": 27587,
+            "to": 27621
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Fig. 8._",
+          "span": {
+            "page": 1,
+            "from": 27623,
+            "to": 27647
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Drawn on Stone by the Author. Printed by C. Hullmandel._]",
+          "span": {
+            "page": 1,
+            "from": 27649,
+            "to": 27707
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 5. Fig. 9._]",
+          "span": {
+            "page": 1,
+            "from": 27709,
+            "to": 27743
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Fig. 10._]",
+          "span": {
+            "page": 1,
+            "from": 27745,
+            "to": 27771
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration:_Fig. 11._",
+          "span": {
+            "page": 1,
+            "from": 27773,
+            "to": 27797
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Drawn on Stone by the Author. Printed by C. Hullmandel._]",
+          "span": {
+            "page": 1,
+            "from": 27799,
+            "to": 27857
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 24880,
+        "endPage": 1,
+        "endOffset": 27862
+      }
+    },
+    {
+      "id": "u-p1-e4d57b90",
+      "kind": "text",
+      "title": "Appendix · Knight’s moves",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "e725092256db5cdef0821c0c50f08a95e14b099cb26562107c230ac183f34218",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "APPENDIX.",
+          "span": {
+            "page": 1,
+            "from": 27883,
+            "to": 27892
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The Knight’s move over the chess board has engaged the attention of so\nmany scientific men, that I cannot doubt that a collection of different\nsolutions of the problem will prove acceptable to all admirers of chess.",
+          "span": {
+            "page": 1,
+            "from": 27895,
+            "to": 28110
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The Knight’s path is of two kinds—terminable and interminable—it is\ninterminable, whenever the last, or concluding, move of a series be\nmade on a square, which lies within the Knight’s reach of that from\nwhich he originally set out—and terminable in every other instance.",
+          "span": {
+            "page": 1,
+            "from": 28112,
+            "to": 28383
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Euler published a paper in the Memoirs of the Academy of Berlin, 1759,\nwhich contains a method of filling up all the squares, setting out from\none of the corners. It also contains an endless or interminable route;\nand explains a principle by which these routes may be varied so as to\nend upon any square. Montmort, Demoivre, and Mairan, have severally\ngiven solutions of the same problem. These solutions will be found in\nthe following collection.",
+          "span": {
+            "page": 1,
+            "from": 28385,
+            "to": 28832
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Observing that the Automaton, under the direction of Mr. Maelzel,\noccasionally traversed half the board, I was induced to pursue\nthe subject, and I found that the move might be performed on any\n_parallelogram_ consisting of _twelve_ squares and upwards, with the\nexception of _fifteen_ and _eighteen_ squares. The whole board admits\nof a great variety both in the terminable and interminable routes.",
+          "span": {
+            "page": 1,
+            "from": 28834,
+            "to": 29233
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In describing the Knight’s path, I have preferred lines to figures;\nthe former giving a clearer idea of the plan pursued, and affording a\ngreater facility of comparing one route with another, than the latter.",
+          "span": {
+            "page": 1,
+            "from": 29235,
+            "to": 29443
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "DIRECTIONS FOR PLACING THE PLATES.",
+          "span": {
+            "page": 1,
+            "from": 29445,
+            "to": 29479
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Plate_  1 _to face the Title._\n        _Plates_ 2 _to_ 5 — _Page_ 36.\n           ——    6 _to_ 10    ——   38.",
+          "span": {
+            "page": 1,
+            "from": 29489,
+            "to": 29598
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 6._]",
+          "span": {
+            "page": 1,
+            "from": 29600,
+            "to": 29626
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 7._]",
+          "span": {
+            "page": 1,
+            "from": 29628,
+            "to": 29654
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 8._]",
+          "span": {
+            "page": 1,
+            "from": 29656,
+            "to": 29682
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 9._]",
+          "span": {
+            "page": 1,
+            "from": 29684,
+            "to": 29710
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Illustration: _Plate 10._]",
+          "span": {
+            "page": 1,
+            "from": 29712,
+            "to": 29739
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 27862,
+        "endPage": 1,
+        "endOffset": 29744
+      }
+    },
+    {
+      "id": "u-p1-f6c7fccb",
+      "kind": "text",
+      "title": "List of the knight’s moves",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "e725092256db5cdef0821c0c50f08a95e14b099cb26562107c230ac183f34218",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "LIST OF THE KNIGHT’S MOVES",
+          "span": {
+            "page": 1,
+            "from": 29744,
+            "to": 29770
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Contained in Plates 6, 7, 8, 9, and 10.",
+          "span": {
+            "page": 1,
+            "from": 29772,
+            "to": 29811
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Methods of performing the Move on Parallelograms less than the whole\nBoard._",
+          "span": {
+            "page": 1,
+            "from": 29814,
+            "to": 29891
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "No. 1 the Move on 12 Squares\n           —   2  -   -   -  20    -\n           —   3  -   -   -  25    -\n           —   4  -   -   -  21    -\n           —   5  -   -   -  24    -\n           —   6  -   -   -  24    -\n           —   7  -   -   -  30    -\n           —   8  -   -   -  36    -\n           —   9  -   -   -  28    -\n           —  10  -   -   -  32    -\n           —  11  -   -   -  35    -\n           —  12  -   -   -  40    -\n           —  13  -   -   -  42    -\n           —  14  -   -   -  48    -\n           —  15  -   -   -  49    -\n           —  16  -   -   -  56    -\n           —  17 an Interminable Route on 48 Squares\n           —  18       Do.         Do.    56    -",
+          "span": {
+            "page": 1,
+            "from": 29904,
+            "to": 30590
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Terminable Routes over the whole Board._",
+          "span": {
+            "page": 1,
+            "from": 30597,
+            "to": 30638
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "No. 20  By Euler\n                   —  21  -    Do.\n                   —  22  -    Do.\n                   —  23  -    Do.\n                   —  24  By Demoivre\n                   —  25  -    Do.\n                   —  26  By Mairan\n                   —  27  By Montmort\n                   —  28  By the Author\n                   —  29  -    Do.",
+          "span": {
+            "page": 1,
+            "from": 30658,
+            "to": 31001
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Interminable Routes over the whole Board._",
+          "span": {
+            "page": 1,
+            "from": 31007,
+            "to": 31050
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "No. 30   By Euler\n                   —  31   By Mons. W.\n                   —  32   By the Author\n                   —  33   -    Do.\n                   —  34   -    Do.\n                   —  35   -    Do.\n                   —  36   -    Do.\n                   —  37   -    Do.\n                   —  38   -    Do.\n                   —  39   -    Do.",
+          "span": {
+            "page": 1,
+            "from": 31070,
+            "to": 31419
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "HOWLETT AND BRIMMER,",
+          "span": {
+            "page": 1,
+            "from": 31422,
+            "to": 31442
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Printers, 10, Frith Street, Soho.",
+          "span": {
+            "page": 1,
+            "from": 31444,
+            "to": 31477
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 29744,
+        "endPage": 1,
+        "endOffset": 31477
+      }
+    }
+  ]
+}

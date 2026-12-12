@@ -1,0 +1,663 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "oxford-graduate-automaton-chess-player-1819",
+    "title": "Observations on the Automaton Chess Player",
+    "subtitle": "Texto completo · sin partidas enlazadas",
+    "author": "An Oxford Graduate (anonymous)",
+    "year": 1819,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "gutenberg": 60420,
+      "sourceUrl": "https://www.gutenberg.org/ebooks/60420"
+    },
+    "pipeline": {
+      "version": "prose-transcript-1",
+      "profileHash": "ef721b678bd4a297f67b635839e0a87cb4d34465b6d3ca368d10e98ea3cf4ace",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "text",
+      "title": "Title pages",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "ef721b678bd4a297f67b635839e0a87cb4d34465b6d3ca368d10e98ea3cf4ace",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "OBSERVATIONS",
+          "span": {
+            "page": 1,
+            "from": 29,
+            "to": 41
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "ON THE",
+          "span": {
+            "page": 1,
+            "from": 75,
+            "to": 81
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Automaton Chess Player.",
+          "span": {
+            "page": 1,
+            "from": 107,
+            "to": 130
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "S. Gosnell, Printer, Little Queen Street, London.",
+          "span": {
+            "page": 1,
+            "from": 146,
+            "to": 195
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "OBSERVATIONS\n                                ON THE\n                               Automaton\n                            CHESS  PLAYER,\n                      _NOW EXHIBITED IN LONDON_,\n                                  AT\n                          4, SPRING GARDENS.",
+          "span": {
+            "page": 1,
+            "from": 229,
+            "to": 495
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "BY AN OXFORD GRADUATE.",
+          "span": {
+            "page": 1,
+            "from": 522,
+            "to": 544
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "----ut speciosa dehinc miracula promat.--HOR.",
+          "span": {
+            "page": 1,
+            "from": 560,
+            "to": 605
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "London:\n                       PRINTED FOR J. HATCHARD,\n                 NO. 190, OPPOSITE ALBANY, PICCADILLY;\n                   AND SOLD BY ALL THE BOOKSELLERS.\n                                 1819.",
+          "span": {
+            "page": 1,
+            "from": 640,
+            "to": 841
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_Price One Shilling._",
+          "span": {
+            "page": 1,
+            "from": 869,
+            "to": 890
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 895
+      }
+    },
+    {
+      "id": "u-p1-f592228d",
+      "kind": "text",
+      "title": "Preface",
+      "region": {
+        "notation": "algebraic-en"
+      },
+      "pipeline": {
+        "version": "prose-transcript-1",
+        "profileHash": "ef721b678bd4a297f67b635839e0a87cb4d34465b6d3ca368d10e98ea3cf4ace",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PREFACE.",
+          "span": {
+            "page": 1,
+            "from": 926,
+            "to": 934
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The science of mechanics is one of those in which the ingenuity of\nmodern artists appears with superior advantage. The ancients, with the\nsingle exception of Archimedes, had but an imperfect knowledge of the\nmysteries of this science, as their attempts in the construction of\ninstruments for marking time, and of the organ, sufficiently prove.\nThis inferiority may be accounted for upon the principle, that the\nhighest discoveries in mechanics do not depend upon the capacity,\nhowever enlarged, of any individual, but upon the successive\ndiscoveries of many individuals, during ages, combined at length, by\nsome powerful genius, and directed to the completion of one great\nobject. Hence it was reserved to modern times, to witness the invention\nof those exquisite and grand combinations of mechanism, which are\ndisplayed in the numerous kinds of watch and clock work, and in the\nhigher order of wind instruments, in their several varieties: and hence\nthe present age has produced the most finished pieces of mechanical\nscience, in the Flute-player of Monsieur de Vaucanson, the Trumpeter\nof Maelzel[1], the Panharmonicon of Mr. Gurk, and the Apollonicon\nof our celebrated native mechanicians, Messrs. ",
+          "span": {
+            "page": 1,
+            "from": 937,
+            "to": 2138
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Flight and Robson[2].\nNotwithstanding, however, the superior ingenuity of modern artists, in\nmechanics, which these scientific inventions discover, it seems to be\na thing absolutely impossible, that any piece of mechanism should be\ninvented, which, possessing perfect mechanical motion, should appear to\nexert the intelligence of a reasoning agent. This seeming impossibility\nis surmounted in the construction of the Automaton Chess Player. The\nstretch of invention shown in this unparalleled instance of mechanical\nskill, will be fully appreciated only by those who can form an\nestimate of the variety of combinations amongst the pieces which a game\nof Chess presents: the constant exercise of acute judgment required\nin anticipating the designs of an antagonist, or in frustrating those\nwhich cannot be foreseen; and the experience in the game, which must\nbe attained by any individual, before he can become qualified to be a\nskilful Chess Player. Some accurate notion, however, of the surprising\npowers which the inventor of this singular piece of mechanism has\ndisplayed, even they who are unacquainted, or but slightly acquainted,\nwith the game of Chess, may derive from a faithful description of it,\nwith respect to its construction, so far as that can be explained,\nand its general manner of working. ",
+          "span": {
+            "page": 1,
+            "from": 2138,
+            "to": 3446
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Such a description, likewise, may\nbe acceptable to those who are adepts in the game, to call to their\nrecollection, any interesting circumstance relating to the Automaton,\nwhich they may have forgotten; and to be a slight memorial of a\nmasterpiece of human ingenuity which excited their liveliest curiosity\nand admiration.",
+          "span": {
+            "page": 1,
+            "from": 3446,
+            "to": 3768
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "\"Indocti discant, ament meminisse periti.\"",
+          "span": {
+            "page": 1,
+            "from": 3784,
+            "to": 3826
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "OBSERVATIONS,",
+          "span": {
+            "page": 1,
+            "from": 3860,
+            "to": 3873
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_&c._",
+          "span": {
+            "page": 1,
+            "from": 3908,
+            "to": 3913
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The celebrated piece of mechanism, called the Automaton Chess Player,\nwas the invention of Wolffgang de Kempelen, a Hungarian gentleman,\nAulic Counsellor to the Royal Chamber of the domains of the Emperor\nin Hungary. His genius for mechanics appeared in early life; and when\nmatured by study, and experimental observation to which the leisure\nthat his employment afforded him, was chiefly devoted, displayed itself\nin various inventions and improvements of great public utility.",
+          "span": {
+            "page": 1,
+            "from": 3916,
+            "to": 4394
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Being at Vienna, in the year 1769, upon business of office, he was\ninvited, by order of the Empress Maria Theresa, to be present at\ncertain experiments of magnetism, which were to be exhibited before\nherself and the Imperial court, by a Frenchman, of the name of\nPelletier. During the exhibition, M. de Kempelen, who was honoured\nwith the familiar conversation of the Empress, dropped a hint that he\nthought himself competent to construct a piece of mechanism, which\nshould produce effects far more surprising and unaccountable than\nthose which she then witnessed. The curiosity of the Empress being\nstrongly reused, she impressed a lively desire to see his idea carried\ninto execution, and drew from him a promise that he would gratify her\nwishes without delay. M. de Kempelen kept his word; and within the\nspace of six months completed his Automaton Chess Player.",
+          "span": {
+            "page": 1,
+            "from": 4396,
+            "to": 5261
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "At Vienna, where it was first produced, it excited the highest\nastonishment and admiration of the Empress and her court, and of many\nillustrious and scientific persons, who examined its extraordinary\npowers. The report of them quickly spread; and the newspapers of the\ntime speak of them in unmeasured terms of approbation. The inventor,\nhowever, with that indifference to popular favour which characterizes\ntrue genius, not only declined making & public exhibition of his\nAutomaton, and refused considerable pecuniary offers from persons\ndesirous of purchasing it; but in his ardour for prosecuting some new\nmechanical pursuit, actually laid it aside, and even proceeded in part\nto take it to pieces.",
+          "span": {
+            "page": 1,
+            "from": 5263,
+            "to": 5964
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In this disordered state it remained during many years, when, on the\noccasion of a visit made by the Grand Duke Paul, of Russia, with his\nconsort, to the court of Vienna, the Emperor Joseph II. recollecting\nthe invention of M. de Kempelen, signified a wish that he should\nexhibit it for the gratification of these august personages. In the\ncourse of five weeks, the numerous repairs which it required, were\ncompleted by the indefatigable genius of its inventor; and on being\nproduced before the Imperial visitors, it excited no less astonishment\nand admiration than at its first appearance. Upon this occasion, M. de\nKempelen was urged and prevailed upon to satisfy general curiosity by\nexhibiting it publicly in Germany and in other countries. Accordingly,\nthe Emperor having granted him permission to absent himself from the\nduties of his employment during two years, he travelled with his\nAutomaton, into various parts of Germany and to Paris; and in the year\n1785, he visited England. At his death, which took place about the year\n1803, the Automaton came into possession of his son, who sold it to the\npresent exhibiter, a man, apparently of great ability in the science of\nmechanics, and inferior only to M. de Kempelen himself.",
+          "span": {
+            "page": 1,
+            "from": 5966,
+            "to": 7200
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "This short historical notice, touching the inventor of the Automaton\nChess Player, and the circumstances which led to its invention and\nfirst exhibition, naturally precedes a description of the Automaton\nitself.",
+          "span": {
+            "page": 1,
+            "from": 7202,
+            "to": 7413
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The room where it is at present exhibited, has an inner apartment,\nwithin which appears the figure of a Turk, as large as life, dressed\nafter the Turkish fashion, sitting behind a chest of three feet and\na half in length, two feet in breadth, and two feet and a half in\nheight, to which it is attached by the wooden seat on which it sits.\nThe chest is placed upon four casters, and together with the figure,\nmay be easily moved to any part of the room. On the plain surface\nformed by the top of the chest, in the centre, is a raised immovable\nchess-board of handsome dimensions, upon which the figure has its eyes\nfixed; its right arm and hand being extended on the chest, and its left\narm somewhat raised, as if in the attitude of holding a Turkish pipe,\nwhich originally was placed in its hand.",
+          "span": {
+            "page": 1,
+            "from": 7415,
+            "to": 8211
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The exhibiter begins by wheeling the chest to the entrance of the\napartment within which it stands, and in face of the spectators. He\nthen opens certain doors contrived in the chest, two in front, and two\nat the back, at the same time pulling put a long shallow drawer at the\nbottom of the chest made to contain the chess men, a cushion for the\narm of the figure to rest upon, and some counters. Two lesser doors,\nsaid a green cloth screen; contrived in the body of the figure, and in\nits lower parts, are likewise opened, and the Turkish robe which covers\nthem is raised; so that the construction both of the figure and chest\ninternally is displayed. In this state the Automaton is moved round for\nthe examination of the spectators; and to banish all suspicion from the\nmost sceptical mind, that any living subject is concealed within any\npart of it, the exhibited introduces a lighted candle into the body\nof the chest and figure, by which the interior of each is, in a great\nmeasure, rendered transparent, and the most secret corner is shown:\nHere it may be observed, that the same precaution to remove suspicion\nis used, if requested, at the close as at the commencement of a game\nof Chess with the Automaton.",
+          "span": {
+            "page": 1,
+            "from": 8213,
+            "to": 9426
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The chest is divided, by a partition, into two unequal chambers. That\nto the right of the figure is the narrowest, and occupies scarcely\none third of the body of the chest. It is filled with little wheels,\nlevers, cylinders, and other machinery used in clock-work. That to the\nleft contains a few wheels, some small barrels with springs, and two\nquarters of a circle placed horizontally. The body and lower parts of\nthe figure contain certain tubes which seem to be conductors to the\nmachinery. After a sufficient time, during which each spectator may\nsatisfy his scruples and his curiosity, the exhibiter recloses the\ndoors of the chest and figure, and the drawer at bottom; makes some\narrangements in the body of the figure, winds up the works with a key\ninserted into a small opening on the side of the chest, places a\ncushion under the left arm of the figure, which now rests upon it, and\nincites any individual present, to play a game of Chess.",
+          "span": {
+            "page": 1,
+            "from": 9428,
+            "to": 10377
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "At one and three o'clock in the afternoon, the Automaton plays only\nends of games, with any person who may be present. On these occasions\nthe pieces are placed on the board, according to a preconcerted\narrangement; and the Automaton invariably wins the game. But at eight\no'clock every evening, it plays an entire game against any antagonist\nwho may offer himself, and generally is the winner, although the\ninventor had not this issue in view as a necessary event.",
+          "span": {
+            "page": 1,
+            "from": 10379,
+            "to": 10843
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In playing a game, the Automaton makes choice of the white pieces,\nand always has the first move. These are small advantages towards\nwinning the game which are cheerfully conceded. It plays with the left\nhand, the right arm and hand being constantly extended on the chest,\nbehind which it is seated. This slight incongruity proceeded from\nabsence of mind in the inventor, who did not perceive his mistake till\nthe machinery of the Automaton was too far completed to admit of the\nmistake being rectified. At the commencement of a game, the Automaton\nmoves its head, as if taking a view of the board; the same motion\noccurs at the close of a game. In making a move, it slowly raises its\nleft arm from the cushion placed under it, and directs it towards the\nsquare of the piece to be moved. Its hand and fingers open on touching\nthe piece, which it takes up, and conveys to any proposed square. The\narm, then, returns with a natural motion to the cushion upon which it\nusually rests. In taking a piece, the Automaton makes the same motions\nof the arm and hand to lay hold of the piece, which it conveys from the\nboard; and then returning to its own piece, it takes it up, and places\nit on the vacant square. ",
+          "span": {
+            "page": 1,
+            "from": 10845,
+            "to": 12050
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "These motions are performed with perfect\ncorrectness; and the dexterity with which the arm acts, especially\nin the delicate operation of castling, seems to be the result of\nspontaneous feeling, bending at the shoulder, elbow, and knuckles, and\ncautiously avoiding to touch any other piece than that which is to be\nmoved, nor ever making a false move.",
+          "span": {
+            "page": 1,
+            "from": 12050,
+            "to": 12400
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "After a move made by its antagonist, the Automaton remains for a few\nmoments only inactive, as if meditating its next move; upon which\nthe motions of the left arm and hand follow. On giving check to the\nKing, it moves its head as a signal. When a false move is made by its\nantagonist, which frequently occurs, through curiosity to observe\nin what manner the Automaton will act: as, for instance, if a Knight\nbe made to move like a Castle, the Automaton taps impatiently on the\nchest, with its right hand, replaces the Knight on its former square,\nand not permitting its antagonist to recover his move, proceeds\nimmediately to move one of its own pieces: thus appearing to punish\nhim for his inattention. The little advantage in play which is hereby\ngained, makes the Automaton more a match for its antagonist, and seems\nto have been contemplated by the inventor as an additional resource\ntowards winning the game.",
+          "span": {
+            "page": 1,
+            "from": 12402,
+            "to": 13315
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "It is of importance that the person matched against the Automaton,\nshould be attentive, in moving a piece, to place it precisely in the\ncentre of its square; otherwise the figure, in attempting to lay\nhold of the piece, may miss its hold, or even sustain some injury in\nthe delicate mechanism of the fingers. When the person has made a\nmove, no alteration in it can take place: and if a piece be touched,\nit must be played somewhere. This rule is strictly observed by the\nAutomaton. If its antagonist hesitates to move for a considerable time,\nit taps smartly on the top of the chest with the right hand, which is\nconstantly extended upon it, as if testifying impatience at his delay.",
+          "span": {
+            "page": 1,
+            "from": 13317,
+            "to": 14001
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "During the time that the Automaton is in motion, a low sound of\nclock-work running down is heard, which ceases soon after its arm\nreturns to the cushion; and then its antagonist may make his move. The\nworks are wound up at intervals, after ten or twelve moves, by the\nexhibiter, who is usually employed in walking up and down the apartment\nin which the Automaton is shown, approaching, however, the chest from\ntime to time, especially on its right side.",
+          "span": {
+            "page": 1,
+            "from": 14003,
+            "to": 14456
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "At the conclusion of the exhibition of the Automaton, on the removal of\nthe chess men from the board, one of the spectators indiscriminately is\nrequested to place a Knight upon any square of the board at pleasure.\nThe Automaton immediately takes up the Knight, and beginning from that\nsquare, it moves the piece, according to its proper motion, so as to\ntouch each of the sixty-three squares of the chess board in turn,\nwithout missing one, or returning to the same square. The square from\nwhich the Knight proceeds is marked by a white counter; and the squares\nsuccessively touched, by red counters, which at length occupy all the\nother squares of the board.",
+          "span": {
+            "page": 1,
+            "from": 14458,
+            "to": 15117
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The description now given of the Automaton Chess Player, with respect\nto its construction, so far as that can be explained, and its general\nmanner of working, naturally suggests an interesting inquiry: What are\nthe immediate causes by which its unparalleled phenomena are produced?",
+          "span": {
+            "page": 1,
+            "from": 15119,
+            "to": 15400
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "To this inquiry no satisfactory answer has yet been made. It is\nallowable, therefore, to hazard some observations in reply to it.\nThe causes sought for appear to be two, which are distinct from each\nother--a moving force from which the left arm and hand of the Automaton\nderive the action peculiar to those parts of the body; and a directing\nforce, by which the same arm and hand, when raised and prepared to\nact, are guided on this side or that, according to circumstances, many\nof which cannot possibly be anticipated, and each of which requires\nthe exertion of the reasoning faculty, sometimes in a high degree.\nTo explain the nature of the moving force, which is employed, is the\nprovince of the professed mechanician, who can account for it upon\nfixed mechanical principles. The operation of that force at a certain\ntime after each move of an antagonist, seems to depend upon the\nmomentary interference of the exhibiter, who though usually employed in\nwalking up and down, approaches the chest when the Automaton is about\nto make a move (p. ",
+          "span": {
+            "page": 1,
+            "from": 15402,
+            "to": 16448
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "20), and appears to touch some spring, near to the\narm of the figure, on the right side, which spring may set in motion\nthe works by which the arm and hand of the Automaton are raised from\nthe cushion, are made to bend at their several joints, so as to grasp\nthe piece to which they may be guided by the directing force, and to\nretain it for a given moment of time, after which, on disposing of the\npiece, the arm and hand become relaxed, and are brought back to their\nusual position. In case a piece is to be taken, or a false move is\nmade by an antagonist, or the Automaton castles (p. 21), by a peculiar\nmanner of touching the spring, these mechanical motions of the arm and\nhand might be repeated de suite; with a variation only in the return of\nthe arm, which would not take place until the end of the repetition.\nBut the mystery in the action of the Automaton--a mystery not less hard\nto be solved by professed mechanicians, than by persons unacquainted\nwith the science of mechanics, arises from the nature and operation\nof the directing force by which the arm and hand of the Automaton,\nwhen raised and prepared to act by the moving force, are guided with\na precision and judgment that baffles the skill even of experienced\nchess players. Various conjectures have been made upon this subject. ",
+          "span": {
+            "page": 1,
+            "from": 16448,
+            "to": 17749
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "It\nwas supposed, for a time, that the directing force was some concealed\nloadstone, until the inventor of the Automaton showed the groundless\nnature of such a supposition, by permitting any person to place the\nmost powerful loadstone in contact with the figure, or upon any part of\nthe chest to which it is attached.",
+          "span": {
+            "page": 1,
+            "from": 17749,
+            "to": 18065
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The most obvious solution of the nature and operation of the directing\nforce may be drawn from the hypothesis, that a living subject is\nenclosed within the left or larger chamber of the chest, who guides\nthe arm and hand of the Automaton when raised, either in this or that\ndirection, according to the ever varying appearance of the game,\nwhich might be discerned through a transparent chess-board. It is\nsufficient, however, in order to refute this hypothesis, to repeat what\nhas been already mentioned in page 17, that both before and after the\nexhibition of the Automaton, the exhibiter is willing to lay open for\nthe examination of every spectator its entire construction internally,\nso as to satisfy the most incredulous person, that no concealment\nwhatsoever of a living subject can take place.",
+          "span": {
+            "page": 1,
+            "from": 18067,
+            "to": 18867
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "With more semblance of reason, it has been conjectured that there is\na communication between the left arm and hand of the Automaton, and a\nperson placed in an adjoining room, who, though unseen, himself, is a\nspectator of the game; and that by means of this communication, the\ndirecting force required may be conveyed at the time when the arm and\nhand are raised. This conjecture, however plausible, may be answered by\nthe statement of a plain fact, referred to before, that M. de Kempelen\nexhibited his Automaton, on two different occasions, at the Imperial\npalace of Vienna; and it is absolutely chimerical to suppose, that upon\nthose occasions, any communication could be opened with an adjoining\napartment in the palace to that in which the Automaton was exhibited.\nStill the question returns, What is the nature and operation of the\ndirecting force, by which the left arm and hand of the Automaton when\nraised, and prepared to act, are guided?",
+          "span": {
+            "page": 1,
+            "from": 18869,
+            "to": 19817
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "With respect to the nature of this directing force, there can be\nonly one reasonable opinion, that it must proceed from the immediate\ndirection of some human agent; and since there is no communication with\nsuch an agent concealed within the chest, or in a room adjoining, it\nmust proceed from the immediate direction of the exhibiter himself.",
+          "span": {
+            "page": 1,
+            "from": 19819,
+            "to": 20161
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Nevertheless the operation of this directing force, or in what secret\nmanner the exhibiter directs the arm and hand of the Automaton when\nraised, yet remains to be explained. M. de Kempelen once threw out\na hint, that the chief merit of his invention lay in the successful\nmanner in which he deceived the spectators; by which hint he seemed\nto imply not only that the exhibiter does interfere in an unperceived\nmanner in directing the arm and hand of the Automaton when raised,\naccording to the varying circumstances of a game of Chess; but that\nthe mode of such interference is very simple. In fact, when the arm\nand hand are raised and prepared to act by the operation of the moving\nforce already explained, the action of a wire or piece of catgut, not\nmuch thicker than a hair, would be sufficient to guide them in any\ndirection; which action, from the delicacy of the medium used, might be\ncommunicated in a manner wholly unperceived by the spectators[3].",
+          "span": {
+            "page": 1,
+            "from": 20163,
+            "to": 21122
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Probably the precise time and instrument of communicating this action,\nwhich are circumstances systematically kept secret, will never be\ndiscovered; and the conception of them, reflects the highest honour\nupon the ingenuity of the inventor. To construct an arm and hand\ncapable of performing the ordinary functions of those parts, would be\nof itself sufficient to secure the reputation of an artist; but to\nmake the same arm and hand almost counterparts of living members in a\nreasoning agent, displays a power of invention as bold and original,\nany that has ever been exhibited to the world.",
+          "span": {
+            "page": 1,
+            "from": 21124,
+            "to": 21716
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "[Footnote 1: This piece of mechanism is shown, together with the\n  Automaton Chess Player, at 4, Spring Gardens.",
+          "span": {
+            "page": 1,
+            "from": 21720,
+            "to": 21832
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Footnote 2: This grand instrument, which performs by mechanical\n  action, or may be played upon by five professors at once, is shown at\n  the rooms, No. 101, St. Martin's Lane.",
+          "span": {
+            "page": 1,
+            "from": 21837,
+            "to": 22013
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Footnote 3: There can be little doubt that the peculiar action of\n  the Automaton (p. 24), by which the Knight is made to touch each of\n  the 68 squares of the chess-board in turn, depends upon the action of\n  machinery alone, without any interference of the exhibiter, except\n  in previously winding up the works. The motions of the head of the\n  figure, and its tapping on the chest (pp. 20-23), are a kind of hors\n  d'Ĺ“uvre.]",
+          "span": {
+            "page": 1,
+            "from": 22018,
+            "to": 22447
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "THE END.",
+          "span": {
+            "page": 1,
+            "from": 22481,
+            "to": 22489
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "_S. Gosnell, Printer, Little Queen Street, London._",
+          "span": {
+            "page": 1,
+            "from": 22502,
+            "to": 22553
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 895,
+        "endPage": 1,
+        "endOffset": 22553
+      }
+    }
+  ]
+}

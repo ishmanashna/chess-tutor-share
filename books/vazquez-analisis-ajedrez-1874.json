@@ -1,0 +1,233 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "vazquez-analisis-ajedrez-1874",
+    "title": "Análisis del juego de ajedrez",
+    "subtitle": "Extracto: signos y abreviaturas (pp. 21–22)",
+    "author": "Andrés Clemente Vázquez",
+    "year": 1874,
+    "lang": "es",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://archive.org/details/analisisdeljueg00vzgoog/page/n27/mode/1up"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "4de2053df2adb3c4c30fedeeffb87ffee8b774aa2bd14915bf8b76026ed0cb4f",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p21-18d8e8c4",
+      "kind": "text",
+      "title": "Capítulo III. De los signos y abreviaturas (pp. 21–22)",
+      "region": {
+        "notation": "descriptive-es"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "4de2053df2adb3c4c30fedeeffb87ffee8b774aa2bd14915bf8b76026ed0cb4f",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "{21}\nCAPÍTULO III. DE LOS SIGNOS Y ABREVIATURAS.",
+          "span": {
+            "page": 21,
+            "from": 0,
+            "to": 48
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Filidor señalaba el tablero por medio de ocho letras y ocho números. Las casillas de abajo, comenzando de izquierda a derecha, eran: la primera A, la segunda B, la tercera C, etc., hasta la H. Cada hilera de casillas, principiando de abajo para arriba, eran A1, A2, etc.; B1, B2, etc., y así sucesivamente todas, del 1 al 8. De modo que, para indicar que se movía el peón del rey blanco dos pasos, decía: «Peón de E2 a E4». El propio movimiento en el peón del rey negro lo designaba de esta manera: «Peón de E7 a E5».",
+          "span": {
+            "page": 21,
+            "from": 50,
+            "to": 567
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Este sistema, lo mismo que otro rara vez usado, y que se reduce a representar las 64 casillas con 64 números, comenzando desde el uno, tiene el inconveniente —como ya dijimos— de ser fastidioso y muy sujeto a equivocaciones. Por lo tanto adoptaremos el método seguido hoy en Francia, en Inglaterra y en los Estados Unidos, cuyo método únicamente consiste en llamar a las piezas por sus nombres, manifestando a cuál casilla van.",
+          "span": {
+            "page": 21,
+            "from": 569,
+            "to": 996
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Cada pieza la significaremos con la letra inicial. Así, una R querrá decir Rey; una D, Dama; una T, Torre; una C, Caballo; una A, Alfil; una P, Peón.",
+          "span": {
+            "page": 21,
+            "from": 998,
+            "to": 1147
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "EJEMPLOS (notación impresa)",
+          "span": {
+            "page": 21,
+            "from": 1149,
+            "to": 1176
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Blancas: 1—P4R; 2—C3AR.\nNegras: 1—P4'R; 2—A4A.",
+          "span": {
+            "page": 21,
+            "from": 1178,
+            "to": 1224
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "{22}\nSe traduce de la siguiente manera:",
+          "span": {
+            "page": 22,
+            "from": 0,
+            "to": 39
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Blancas: 1.ª jugada. Peón a la 4.ª casilla del rey.\nNegras: Lo mismo.\nBlancas: 2.ª jugada. Caballo a la 3.ª casilla del alfil del rey.\nNegras: Alfil a la 4.ª casilla del otro alfil.",
+          "span": {
+            "page": 22,
+            "from": 41,
+            "to": 222
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "En resumen, las piezas serán representadas con la primera de sus letras, y las casillas de las mismas con los números del 1 al 8; contándose en el tablero de abajo para arriba. Hay, pues, números en este orden, pero de una manera muy secundaria. La casilla donde está la torre del rey se llama «1.ª de la torre del rey»; la que se halla inmediatamente arriba, «2.ª de la torre del rey», y así sucesivamente. La casilla donde está el rey se denomina «1.ª del rey»; la de arriba, «2.ª del rey», etc. Esto mismo pasa con todas las piezas.",
+          "span": {
+            "page": 22,
+            "from": 224,
+            "to": 759
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Hay que hacer otra observación. Supongamos que se diga en el libro:",
+          "span": {
+            "page": 22,
+            "from": 761,
+            "to": 828
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Blancas: P4D.\nNegras: P4D.",
+          "span": {
+            "page": 22,
+            "from": 830,
+            "to": 856
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "La traducción literal será:",
+          "span": {
+            "page": 22,
+            "from": 858,
+            "to": 885
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Blancas: Peón a la 4.ª casilla de la dama blanca.\nNegras: Peón a la 4.ª casilla de la dama negra.",
+          "span": {
+            "page": 22,
+            "from": 887,
+            "to": 984
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Cada jugador, en consecuencia, cuenta las casillas partiendo de su mismo juego.",
+          "span": {
+            "page": 22,
+            "from": 986,
+            "to": 1065
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 21,
+        "startOffset": 0,
+        "endPage": 22,
+        "endOffset": 1065
+      }
+    }
+  ]
+}

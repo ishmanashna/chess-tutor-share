@@ -1,0 +1,1869 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "capablanca-corzo-game1",
+    "title": "My Chess Career",
+    "subtitle": "Extractos jugables: Corzo y Raubitscheck, capitulos II-III",
+    "author": "José Raúl Capablanca",
+    "year": 1920,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://en.wikisource.org/wiki/Index:My_Chess_Career_(Capablanca).djvu"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "game",
+      "title": "Corzo vs. Capablanca",
+      "region": {
+        "notation": "descriptive-en",
+        "lang": "en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [
+        {
+          "id": "s0",
+          "start": {
+            "start": true
+          },
+          "positionFrom": "standard",
+          "moves": [
+            {
+              "san": "e4",
+              "src": "P — K 4",
+              "span": {
+                "page": 1,
+                "from": 92,
+                "to": 99
+              }
+            },
+            {
+              "san": "e5",
+              "src": "P — K 4",
+              "span": {
+                "page": 1,
+                "from": 102,
+                "to": 109
+              }
+            },
+            {
+              "san": "Nc3",
+              "src": "Kt — Q B 3",
+              "span": {
+                "page": 1,
+                "from": 115,
+                "to": 125
+              }
+            },
+            {
+              "san": "Nc6",
+              "src": "Kt — Q B 3",
+              "span": {
+                "page": 1,
+                "from": 128,
+                "to": 138
+              }
+            },
+            {
+              "san": "f4",
+              "src": "P — B 4",
+              "span": {
+                "page": 1,
+                "from": 144,
+                "to": 151
+              }
+            },
+            {
+              "san": "exf4",
+              "src": "P × P",
+              "span": {
+                "page": 1,
+                "from": 346,
+                "to": 351
+              }
+            },
+            {
+              "san": "Nf3",
+              "src": "Kt ― B 3",
+              "span": {
+                "page": 1,
+                "from": 357,
+                "to": 365
+              }
+            },
+            {
+              "san": "g5",
+              "src": "P — K Kt 4",
+              "span": {
+                "page": 1,
+                "from": 368,
+                "to": 378
+              }
+            },
+            {
+              "san": "h4",
+              "src": "P — K R 4",
+              "span": {
+                "page": 1,
+                "from": 384,
+                "to": 393
+              }
+            },
+            {
+              "san": "g4",
+              "src": "P — Kt 5",
+              "span": {
+                "page": 1,
+                "from": 396,
+                "to": 404
+              }
+            },
+            {
+              "san": "Ng5",
+              "src": "Kt — K Kt 5",
+              "span": {
+                "page": 1,
+                "from": 410,
+                "to": 421
+              }
+            },
+            {
+              "san": "h6",
+              "src": "P — K R 3",
+              "span": {
+                "page": 1,
+                "from": 424,
+                "to": 433
+              }
+            },
+            {
+              "san": "Nxf7",
+              "src": "Kt × P",
+              "span": {
+                "page": 1,
+                "from": 439,
+                "to": 445
+              }
+            },
+            {
+              "san": "Kxf7",
+              "src": "K × Kt",
+              "span": {
+                "page": 1,
+                "from": 448,
+                "to": 454
+              }
+            },
+            {
+              "san": "d4",
+              "src": "P — Q 4",
+              "span": {
+                "page": 1,
+                "from": 460,
+                "to": 467
+              }
+            },
+            {
+              "san": "d5",
+              "src": "P — Q 4",
+              "span": {
+                "page": 1,
+                "from": 470,
+                "to": 477
+              }
+            },
+            {
+              "san": "exd5",
+              "src": "P × P",
+              "span": {
+                "page": 1,
+                "from": 537,
+                "to": 542
+              }
+            },
+            {
+              "san": "Qe7+",
+              "src": "Q — K 2 ch",
+              "span": {
+                "page": 1,
+                "from": 545,
+                "to": 555
+              }
+            },
+            {
+              "san": "Kf2",
+              "src": "K — B 2",
+              "span": {
+                "page": 1,
+                "from": 964,
+                "to": 971
+              }
+            },
+            {
+              "san": "g3+",
+              "src": "P — Kt 6 ch",
+              "span": {
+                "page": 1,
+                "from": 974,
+                "to": 985
+              }
+            },
+            {
+              "san": "Kg1",
+              "src": "K — Kt",
+              "span": {
+                "page": 1,
+                "from": 992,
+                "to": 998
+              }
+            },
+            {
+              "san": "Nxd4",
+              "src": "Kt × P",
+              "span": {
+                "page": 1,
+                "from": 1529,
+                "to": 1535
+              }
+            },
+            {
+              "san": "Qxd4",
+              "src": "Q × Kt",
+              "span": {
+                "page": 1,
+                "from": 1542,
+                "to": 1548
+              }
+            },
+            {
+              "san": "Qc5",
+              "src": "Q — B 4",
+              "span": {
+                "page": 1,
+                "from": 1551,
+                "to": 1558
+              }
+            },
+            {
+              "san": "Ne2",
+              "src": "Kt — K 2",
+              "span": {
+                "page": 1,
+                "from": 1565,
+                "to": 1573
+              }
+            },
+            {
+              "san": "Qb6",
+              "src": "Q — Kt 3",
+              "span": {
+                "page": 1,
+                "from": 1576,
+                "to": 1584
+              }
+            },
+            {
+              "san": "Qxb6",
+              "src": "Q × Q",
+              "span": {
+                "page": 1,
+                "from": 1591,
+                "to": 1596
+              }
+            },
+            {
+              "san": "axb6",
+              "src": "R P × Q",
+              "span": {
+                "page": 1,
+                "from": 1599,
+                "to": 1606
+              }
+            },
+            {
+              "san": "Nd4",
+              "src": "Kt — Q 4",
+              "span": {
+                "page": 1,
+                "from": 1613,
+                "to": 1621
+              }
+            },
+            {
+              "san": "Bc5",
+              "src": "B — Q B 4",
+              "span": {
+                "page": 1,
+                "from": 1624,
+                "to": 1633
+              }
+            },
+            {
+              "san": "c3",
+              "src": "P — B 3",
+              "span": {
+                "page": 1,
+                "from": 1640,
+                "to": 1647
+              }
+            },
+            {
+              "san": "Ra4",
+              "src": "R — R 5",
+              "span": {
+                "page": 1,
+                "from": 1650,
+                "to": 1657
+              }
+            },
+            {
+              "san": "Be2",
+              "src": "B — K 2",
+              "span": {
+                "page": 1,
+                "from": 1664,
+                "to": 1671
+              }
+            },
+            {
+              "san": "Bxd4+",
+              "src": "B × Kt ch",
+              "span": {
+                "page": 1,
+                "from": 1674,
+                "to": 1683
+              }
+            },
+            {
+              "san": "cxd4",
+              "src": "P × B",
+              "span": {
+                "page": 1,
+                "from": 1690,
+                "to": 1695
+              }
+            },
+            {
+              "san": "Rxd4",
+              "src": "R × Q P",
+              "span": {
+                "page": 1,
+                "from": 1698,
+                "to": 1705
+              }
+            },
+            {
+              "san": "b3",
+              "src": "P — Kt 3",
+              "span": {
+                "page": 1,
+                "from": 1712,
+                "to": 1720
+              }
+            },
+            {
+              "san": "Nf6",
+              "src": "Kt — B 3",
+              "span": {
+                "page": 1,
+                "from": 1723,
+                "to": 1731
+              }
+            },
+            {
+              "san": "Bb2",
+              "src": "B — Kt",
+              "span": {
+                "page": 1,
+                "from": 1738,
+                "to": 1744
+              }
+            },
+            {
+              "san": "Rd2",
+              "src": "R — Q 7",
+              "span": {
+                "page": 1,
+                "from": 1747,
+                "to": 1754
+              }
+            },
+            {
+              "san": "Bh5+",
+              "src": "B — R 5 ch",
+              "span": {
+                "page": 1,
+                "from": 1761,
+                "to": 1771
+              }
+            },
+            {
+              "san": "Nxh5",
+              "src": "Kt × B",
+              "span": {
+                "page": 1,
+                "from": 1774,
+                "to": 1780
+              }
+            },
+            {
+              "san": "Bxh8",
+              "src": "B × R",
+              "span": {
+                "page": 1,
+                "from": 1787,
+                "to": 1792
+              }
+            },
+            {
+              "san": "f3",
+              "src": "P — B 6",
+              "span": {
+                "page": 1,
+                "from": 1795,
+                "to": 1802
+              }
+            },
+            {
+              "san": "gxf3",
+              "src": "P × P",
+              "span": {
+                "page": 1,
+                "from": 1809,
+                "to": 1814
+              }
+            },
+            {
+              "san": "Nf4",
+              "src": "Kt — B 5",
+              "span": {
+                "page": 1,
+                "from": 1817,
+                "to": 1825
+              }
+            },
+            {
+              "san": "Be5",
+              "src": "B — K 5",
+              "span": {
+                "page": 1,
+                "from": 1832,
+                "to": 1839
+              }
+            },
+            {
+              "san": "Rg2+",
+              "src": "R — Kt 7 ch",
+              "span": {
+                "page": 1,
+                "from": 1842,
+                "to": 1853
+              }
+            },
+            {
+              "san": "Kf1",
+              "src": "K — B",
+              "span": {
+                "page": 1,
+                "from": 1860,
+                "to": 1865
+              }
+            },
+            {
+              "san": "Rf2+",
+              "src": "R — B 7 ch",
+              "span": {
+                "page": 1,
+                "from": 1868,
+                "to": 1878
+              }
+            },
+            {
+              "san": "Ke1",
+              "src": "K — K",
+              "span": {
+                "page": 1,
+                "from": 1885,
+                "to": 1890
+              }
+            },
+            {
+              "san": "Nd3+",
+              "src": "Kt — Q 6 ch",
+              "span": {
+                "page": 1,
+                "from": 1893,
+                "to": 1904
+              }
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 5,
+            "variation": "main"
+          },
+          "text": "Corzo knew my complete lack of book knowledge, consequently he tried repeatedly to play gambits of this sort where it would be difficult for me to find the proper answer.",
+          "span": {
+            "page": 1,
+            "from": 155,
+            "to": 325
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 16,
+            "variation": "main"
+          },
+          "text": "rwards Corzo told me that the book recommended Q 3.",
+          "span": {
+            "page": 1,
+            "from": 479,
+            "to": 530
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 18,
+            "variation": "main"
+          },
+          "text": "We had played this variation in a previous game, and Corzo had answered B — K 2 to this check. The game ended in a draw, but I should have won. Corzo analyzed the position and told someone that he should have played K — B 2. When I heard this I analyzed the situation myselt and decided to play it again, as I thought that Black should win with the continuation which I put in practice in this game.",
+          "span": {
+            "page": 1,
+            "from": 557,
+            "to": 956
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 21,
+            "variation": "main"
+          },
+          "text": "+---+---+---+---+---+---+---+---+\n| r | | b | | | b | n | r |\n+---+---+---+---+---+---+---+---+\n| p | p | p | | q | k | | |\n+---+---+---+---+---+---+---+---+\n| | | n | | | | | p |\n+---+---+---+---+---+---+---+---+\n| | | | P | | | | |\n+---+---+---+---+---+---+---+---+\n| | | | P | | p | | P |\n+---+---+---+---+---+---+---+---+\n| | | N | | | | p | |\n+---+---+---+---+---+---+---+---+\n| P | P | P | | | | P | |\n+---+---+---+---+---+---+---+---+\n| R | | B | Q | | B | K | R |\n+---+---+---+---+---+---+---+---+",
+          "span": {
+            "page": 1,
+            "from": 1002,
+            "to": 1507
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 52,
+            "variation": "main"
+          },
+          "text": "Resigns.",
+          "span": {
+            "page": 1,
+            "from": 1907,
+            "to": 1915
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 87,
+            "to": 89
+          },
+          "text": "1."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 110,
+            "to": 112
+          },
+          "text": "2."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 139,
+            "to": 141
+          },
+          "text": "3."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 327,
+            "to": 329
+          },
+          "text": "3."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 352,
+            "to": 354
+          },
+          "text": "4."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 379,
+            "to": 381
+          },
+          "text": "5."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 405,
+            "to": 407
+          },
+          "text": "6."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 434,
+            "to": 436
+          },
+          "text": "7."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 455,
+            "to": 457
+          },
+          "text": "8."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 532,
+            "to": 534
+          },
+          "text": "9."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 958,
+            "to": 961
+          },
+          "text": "10."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 986,
+            "to": 989
+          },
+          "text": "11."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1509,
+            "to": 1512
+          },
+          "text": "11."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1536,
+            "to": 1539
+          },
+          "text": "12."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1559,
+            "to": 1562
+          },
+          "text": "13."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1585,
+            "to": 1588
+          },
+          "text": "14."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1607,
+            "to": 1610
+          },
+          "text": "15."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1634,
+            "to": 1637
+          },
+          "text": "16."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1658,
+            "to": 1661
+          },
+          "text": "17."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1684,
+            "to": 1687
+          },
+          "text": "18."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1706,
+            "to": 1709
+          },
+          "text": "19."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1732,
+            "to": 1735
+          },
+          "text": "20."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1755,
+            "to": 1758
+          },
+          "text": "21."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1781,
+            "to": 1784
+          },
+          "text": "22."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1803,
+            "to": 1806
+          },
+          "text": "23."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1826,
+            "to": 1829
+          },
+          "text": "24."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1854,
+            "to": 1857
+          },
+          "text": "25."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 1,
+            "from": 1879,
+            "to": 1882
+          },
+          "text": "26."
+        }
+      ],
+      "readings": 1,
+      "status": "ok",
+      "flags": [
+        {
+          "kind": "other",
+          "rule": "agent-moves",
+          "note": "SAN/UCI written by the reader; checker replays, does not parse printed notation."
+        }
+      ],
+      "result": "0-1",
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 1917
+      }
+    },
+    {
+      "id": "u-p2-e6b190f6",
+      "kind": "text",
+      "title": "The Years 1906–1908",
+      "region": {
+        "notation": "descriptive-en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "CHAPTER III.",
+          "span": {
+            "page": 2,
+            "from": 0,
+            "to": 12
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The Years 1906—1908.",
+          "span": {
+            "page": 2,
+            "from": 14,
+            "to": 34
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "After two years, in the course of which I had done a great deal of physical sport, I left the University and dedicated most of my time to chess. During those two years I played many a serious game, mostly in summer, against the strongest players of the Manhattan Chess Club, and as one by one I mowed them down without the loss of a single game my superiority became apparent. From that period I take the following games, with the notes I wrote at the time.",
+          "span": {
+            "page": 2,
+            "from": 36,
+            "to": 493
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 2,
+        "startOffset": 0,
+        "endPage": 2,
+        "endOffset": 495
+      }
+    },
+    {
+      "id": "u-p2-2ad309da",
+      "kind": "game",
+      "title": "Game No. 3 — King’s Gambit: Raubitscheck vs. Capablanca",
+      "region": {
+        "notation": "descriptive-en",
+        "lang": "en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [
+        {
+          "id": "s0",
+          "start": {
+            "start": true
+          },
+          "positionFrom": "standard",
+          "moves": [
+            {
+              "san": "e4",
+              "src": "P — K 4",
+              "span": {
+                "page": 2,
+                "from": 606,
+                "to": 613
+              },
+              "printedNumber": 1
+            },
+            {
+              "san": "e5",
+              "src": "P — K 4",
+              "span": {
+                "page": 2,
+                "from": 616,
+                "to": 623
+              },
+              "printedNumber": 1
+            },
+            {
+              "san": "f4",
+              "src": "P — K B 4",
+              "span": {
+                "page": 2,
+                "from": 629,
+                "to": 638
+              },
+              "printedNumber": 2
+            },
+            {
+              "san": "exf4",
+              "src": "P × P",
+              "span": {
+                "page": 2,
+                "from": 641,
+                "to": 646
+              },
+              "printedNumber": 2
+            },
+            {
+              "san": "Nf3",
+              "src": "Kt — K B 3",
+              "span": {
+                "page": 2,
+                "from": 652,
+                "to": 662
+              },
+              "printedNumber": 3
+            },
+            {
+              "san": "g5",
+              "src": "P — K Kt 4",
+              "span": {
+                "page": 2,
+                "from": 665,
+                "to": 675
+              },
+              "printedNumber": 3
+            },
+            {
+              "san": "Bc4",
+              "src": "B — B 4",
+              "span": {
+                "page": 2,
+                "from": 681,
+                "to": 688
+              },
+              "printedNumber": 4
+            },
+            {
+              "san": "Bg7",
+              "src": "B — Kt 2",
+              "span": {
+                "page": 2,
+                "from": 691,
+                "to": 699
+              },
+              "printedNumber": 4
+            },
+            {
+              "san": "h4",
+              "src": "P — K R 4",
+              "span": {
+                "page": 2,
+                "from": 705,
+                "to": 714
+              },
+              "printedNumber": 5
+            },
+            {
+              "san": "h6",
+              "src": "P — K R 3",
+              "span": {
+                "page": 2,
+                "from": 717,
+                "to": 726
+              },
+              "printedNumber": 5
+            },
+            {
+              "san": "d4",
+              "src": "P — Q 4",
+              "span": {
+                "page": 2,
+                "from": 732,
+                "to": 739
+              },
+              "printedNumber": 6
+            },
+            {
+              "san": "Nc6",
+              "src": "Kt — Q B 3",
+              "span": {
+                "page": 2,
+                "from": 742,
+                "to": 752
+              },
+              "printedNumber": 6
+            },
+            {
+              "san": "c3",
+              "src": "P — B 3",
+              "span": {
+                "page": 2,
+                "from": 758,
+                "to": 765
+              },
+              "printedNumber": 7
+            },
+            {
+              "san": "d6",
+              "src": "P — Q 3",
+              "span": {
+                "page": 2,
+                "from": 768,
+                "to": 775
+              },
+              "printedNumber": 7
+            },
+            {
+              "san": "O-O",
+              "src": "Castles",
+              "span": {
+                "page": 2,
+                "from": 781,
+                "to": 788
+              },
+              "printedNumber": 8
+            },
+            {
+              "san": "Qe7",
+              "src": "Q — K 2",
+              "span": {
+                "page": 2,
+                "from": 791,
+                "to": 798
+              },
+              "printedNumber": 8
+            },
+            {
+              "san": "Qb3",
+              "src": "Q — Kt 3",
+              "span": {
+                "page": 2,
+                "from": 804,
+                "to": 812
+              },
+              "printedNumber": 9
+            },
+            {
+              "san": "Nd8",
+              "src": "Kt — Q",
+              "span": {
+                "page": 2,
+                "from": 815,
+                "to": 821
+              },
+              "printedNumber": 9
+            },
+            {
+              "san": "hxg5",
+              "src": "P × P",
+              "span": {
+                "page": 2,
+                "from": 827,
+                "to": 832
+              },
+              "printedNumber": 10
+            },
+            {
+              "san": "hxg5",
+              "src": "P × P",
+              "span": {
+                "page": 2,
+                "from": 937,
+                "to": 942
+              },
+              "printedNumber": 10
+            },
+            {
+              "san": "Qb5+",
+              "src": "Q — Kt 5 ch",
+              "span": {
+                "page": 2,
+                "from": 949,
+                "to": 960
+              },
+              "printedNumber": 11
+            },
+            {
+              "san": "Bd7",
+              "src": "B — Q 2",
+              "span": {
+                "page": 2,
+                "from": 963,
+                "to": 970
+              },
+              "printedNumber": 11
+            },
+            {
+              "san": "Qxg5",
+              "src": "Q × K Kt P",
+              "span": {
+                "page": 2,
+                "from": 977,
+                "to": 987
+              },
+              "printedNumber": 12
+            },
+            {
+              "san": "Bf6",
+              "src": "B — K B 3",
+              "span": {
+                "page": 2,
+                "from": 990,
+                "to": 999
+              },
+              "printedNumber": 12
+            },
+            {
+              "san": "Qxf4",
+              "src": "Q × P",
+              "span": {
+                "page": 2,
+                "from": 1006,
+                "to": 1011
+              },
+              "printedNumber": 13
+            },
+            {
+              "san": "Ne6",
+              "src": "Kt — K 3",
+              "span": {
+                "page": 2,
+                "from": 1014,
+                "to": 1022
+              },
+              "printedNumber": 13
+            },
+            {
+              "san": "Bxe6",
+              "src": "B × Kt",
+              "span": {
+                "page": 2,
+                "from": 1029,
+                "to": 1035
+              },
+              "printedNumber": 14
+            },
+            {
+              "san": "Bxe6",
+              "src": "B × B",
+              "span": {
+                "page": 2,
+                "from": 1038,
+                "to": 1043
+              },
+              "printedNumber": 14
+            },
+            {
+              "san": "e5",
+              "src": "P — K 5",
+              "span": {
+                "page": 2,
+                "from": 1050,
+                "to": 1057
+              },
+              "printedNumber": 15
+            },
+            {
+              "san": "dxe5",
+              "src": "P × P",
+              "span": {
+                "page": 2,
+                "from": 1060,
+                "to": 1065
+              },
+              "printedNumber": 15
+            },
+            {
+              "san": "Nxe5",
+              "src": "Kt × P",
+              "span": {
+                "page": 2,
+                "from": 1072,
+                "to": 1078
+              },
+              "printedNumber": 16
+            },
+            {
+              "san": "O-O-O",
+              "src": "Castles",
+              "span": {
+                "page": 2,
+                "from": 1133,
+                "to": 1140
+              },
+              "printedNumber": 16
+            },
+            {
+              "san": "Na3",
+              "src": "Kt — R 3",
+              "span": {
+                "page": 2,
+                "from": 1147,
+                "to": 1155
+              },
+              "printedNumber": 17
+            },
+            {
+              "san": "Rh4",
+              "src": "R — R 5",
+              "span": {
+                "page": 2,
+                "from": 1158,
+                "to": 1165
+              },
+              "printedNumber": 17
+            },
+            {
+              "san": "Qg3",
+              "src": "Q — Kt 3",
+              "span": {
+                "page": 2,
+                "from": 1172,
+                "to": 1180
+              },
+              "printedNumber": 18
+            },
+            {
+              "san": "Bxe5",
+              "src": "B × Kt",
+              "span": {
+                "page": 2,
+                "from": 1183,
+                "to": 1189
+              },
+              "printedNumber": 18
+            },
+            {
+              "san": "Qxe5",
+              "src": "Q × B",
+              "span": {
+                "page": 2,
+                "from": 1196,
+                "to": 1201
+              },
+              "printedNumber": 19
+            },
+            {
+              "san": "Rd5",
+              "src": "R — Q 4",
+              "span": {
+                "page": 2,
+                "from": 1204,
+                "to": 1211
+              },
+              "printedNumber": 19
+            },
+            {
+              "san": "Qg7",
+              "src": "Q — Kt 7",
+              "span": {
+                "page": 2,
+                "from": 1218,
+                "to": 1226
+              },
+              "printedNumber": 20
+            },
+            {
+              "san": "Rg4",
+              "src": "R — Kt 5",
+              "span": {
+                "page": 2,
+                "from": 1229,
+                "to": 1237
+              },
+              "printedNumber": 20
+            },
+            {
+              "san": "Qh7",
+              "src": "Q — R 7",
+              "span": {
+                "page": 2,
+                "from": 1244,
+                "to": 1251
+              },
+              "printedNumber": 21
+            },
+            {
+              "san": "Nf6",
+              "src": "Kt — B 3!",
+              "span": {
+                "page": 2,
+                "from": 1254,
+                "to": 1263
+              },
+              "printedNumber": 21
+            },
+            {
+              "san": "Qh8+",
+              "src": "Q — R 8 ch",
+              "span": {
+                "page": 2,
+                "from": 1270,
+                "to": 1280
+              },
+              "printedNumber": 22
+            },
+            {
+              "san": "Rd8",
+              "src": "R — Q!",
+              "span": {
+                "page": 2,
+                "from": 1283,
+                "to": 1289
+              },
+              "printedNumber": 22
+            },
+            {
+              "san": "Qxf6",
+              "src": "Q × Kt",
+              "span": {
+                "page": 2,
+                "from": 1296,
+                "to": 1302
+              },
+              "printedNumber": 23
+            },
+            {
+              "san": "Rdg8",
+              "src": "Q R — Kt!",
+              "span": {
+                "page": 2,
+                "from": 1305,
+                "to": 1314
+              },
+              "printedNumber": 23
+            },
+            {
+              "san": "Rf2",
+              "src": "R — B 2",
+              "span": {
+                "page": 2,
+                "from": 1813,
+                "to": 1820
+              },
+              "printedNumber": 24
+            },
+            {
+              "san": "Rxg2+",
+              "src": "R × P ch",
+              "span": {
+                "page": 2,
+                "from": 1914,
+                "to": 1922
+              },
+              "printedNumber": 24
+            },
+            {
+              "san": "Kf1",
+              "src": "K — B",
+              "span": {
+                "page": 2,
+                "from": 1929,
+                "to": 1934
+              },
+              "printedNumber": 25
+            },
+            {
+              "san": "Bc4+",
+              "src": "B — B 5 ch",
+              "span": {
+                "page": 2,
+                "from": 1937,
+                "to": 1947
+              },
+              "printedNumber": 25
+            },
+            {
+              "san": "Nxc4",
+              "src": "Kt × B",
+              "span": {
+                "page": 2,
+                "from": 1954,
+                "to": 1960
+              },
+              "printedNumber": 26
+            },
+            {
+              "san": "Rg1#",
+              "src": "R — Kt 8 mate",
+              "span": {
+                "page": 2,
+                "from": 1963,
+                "to": 1976
+              },
+              "printedNumber": 26
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 19,
+            "variation": "main"
+          },
+          "text": "In this way White gains a Pawn, but permits Black to work up a terrific attack.",
+          "span": {
+            "page": 2,
+            "from": 836,
+            "to": 915
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 31,
+            "variation": "main"
+          },
+          "text": "P × P would have been better.",
+          "span": {
+            "page": 2,
+            "from": 1082,
+            "to": 1111
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 46,
+            "variation": "main"
+          },
+          "text": "+---+---+---+---+---+---+---+---+\n| | | k | | | | r | |\n+---+---+---+---+---+---+---+---+\n| p | p | p | | q | p | | |\n+---+---+---+---+---+---+---+---+\n| | | | | b | Q | | |\n+---+---+---+---+---+---+---+---+\n| | | | | | | | |\n+---+---+---+---+---+---+---+---+\n| | | | P | | | r | |\n+---+---+---+---+---+---+---+---+\n| N | | P | | | | | |\n+---+---+---+---+---+---+---+---+\n| P | P | | | | | P | |\n+---+---+---+---+---+---+---+---+\n| R | | B | | | R | K | |\n+---+---+---+---+---+---+---+---+",
+          "span": {
+            "page": 2,
+            "from": 1316,
+            "to": 1805
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 47,
+            "variation": "main"
+          },
+          "text": "If Q × Q, R × P ch, K — R, B — Q 4, and mate follows in a few moves.",
+          "span": {
+            "page": 2,
+            "from": 1824,
+            "to": 1892
+          }
+        }
+      ],
+      "variations": [
+        {
+          "id": "v16",
+          "parent": "main",
+          "segment": 0,
+          "fromPly": 30,
+          "moves": [
+            {
+              "san": "dxe5",
+              "src": "P × P",
+              "span": {
+                "page": 2,
+                "from": 1082,
+                "to": 1087
+              },
+              "uci": "d4e5"
+            }
+          ]
+        },
+        {
+          "id": "v24",
+          "parent": "main",
+          "segment": 0,
+          "fromPly": 46,
+          "moves": [
+            {
+              "san": "Qxe7",
+              "src": "Q × Q",
+              "span": {
+                "page": 2,
+                "from": 1827,
+                "to": 1832
+              },
+              "uci": "f6e7"
+            },
+            {
+              "san": "Rxg2+",
+              "src": "R × P ch",
+              "span": {
+                "page": 2,
+                "from": 1834,
+                "to": 1842
+              },
+              "uci": "g4g2"
+            },
+            {
+              "san": "Kh1",
+              "src": "K — R",
+              "span": {
+                "page": 2,
+                "from": 1844,
+                "to": 1849
+              },
+              "uci": "g1h1"
+            },
+            {
+              "san": "Bd5",
+              "src": "B — Q 4",
+              "span": {
+                "page": 2,
+                "from": 1851,
+                "to": 1858
+              },
+              "uci": "e6d5"
+            }
+          ]
+        }
+      ],
+      "checkpoints": [],
+      "skips": [
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 601,
+            "to": 603
+          },
+          "text": "1."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 624,
+            "to": 626
+          },
+          "text": "2."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 647,
+            "to": 649
+          },
+          "text": "3."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 676,
+            "to": 678
+          },
+          "text": "4."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 700,
+            "to": 702
+          },
+          "text": "5."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 727,
+            "to": 729
+          },
+          "text": "6."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 753,
+            "to": 755
+          },
+          "text": "7."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 776,
+            "to": 778
+          },
+          "text": "8."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 799,
+            "to": 801
+          },
+          "text": "9."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 822,
+            "to": 825
+          },
+          "text": "10 "
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 917,
+            "to": 920
+          },
+          "text": "10."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 943,
+            "to": 946
+          },
+          "text": "11."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 971,
+            "to": 974
+          },
+          "text": "12."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1000,
+            "to": 1003
+          },
+          "text": "13."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1023,
+            "to": 1026
+          },
+          "text": "14."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1044,
+            "to": 1047
+          },
+          "text": "15."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1066,
+            "to": 1069
+          },
+          "text": "16."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1113,
+            "to": 1116
+          },
+          "text": "16."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1141,
+            "to": 1144
+          },
+          "text": "17."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1166,
+            "to": 1169
+          },
+          "text": "18."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1190,
+            "to": 1193
+          },
+          "text": "19."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1212,
+            "to": 1215
+          },
+          "text": "20."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1238,
+            "to": 1241
+          },
+          "text": "21."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1264,
+            "to": 1267
+          },
+          "text": "22."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1290,
+            "to": 1293
+          },
+          "text": "23."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1807,
+            "to": 1810
+          },
+          "text": "24."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1894,
+            "to": 1897
+          },
+          "text": "24."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1923,
+            "to": 1926
+          },
+          "text": "25."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 2,
+            "from": 1948,
+            "to": 1951
+          },
+          "text": "26."
+        }
+      ],
+      "readings": 1,
+      "status": "ok",
+      "flags": [
+        {
+          "kind": "other",
+          "rule": "agent-moves",
+          "note": "SAN/UCI written by the reader; checker replays, does not parse printed notation."
+        }
+      ],
+      "result": "0-1",
+      "source": {
+        "startPage": 2,
+        "startOffset": 495,
+        "endPage": 2,
+        "endOffset": 1978
+      }
+    }
+  ]
+}

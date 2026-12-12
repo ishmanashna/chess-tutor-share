@@ -1,0 +1,339 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "walker-chess-and-chess-players-1850",
+    "title": "Chess & Chess-Players",
+    "subtitle": "1850 excerpts: Preface and the opening of The Chess Automaton",
+    "author": "George Walker",
+    "year": 1850,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Chess_and_chess-players-_%28IA_bub_gb_TcsCAAAAYAAJ%29.pdf"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p1-a6685f3b",
+      "kind": "text",
+      "title": "Preface",
+      "region": {
+        "notation": "descriptive-en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "PREFACE.",
+          "span": {
+            "page": 1,
+            "from": 0,
+            "to": 8
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "These sketches were first published, years since, in various magazines and journals; and are now presented in a volume, as a partial retrospect of the dark days that are gone; when the march of Chess was in its infancy.",
+          "span": {
+            "page": 1,
+            "from": 10,
+            "to": 229
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "In writing these papers, my object was to place the King of Sports before the public at large, in somewhat bolder relief, by entwining Chess with Romance:—the union going at times terribly against the grain—both hacks having been little used to run in double harness, and therefore not always taking the collar kindly. Reading the sheets now for press, as a whole, I observe certain undesirable repetitions of thought and phrase, occasionally; consequent, I believe, on the confined nature of my theme—the detached character of the essays—and the great space of time over which their original appearance was distributed. But the book must go as it is.",
+          "span": {
+            "page": 1,
+            "from": 231,
+            "to": 882
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "“Other times, other cares.” I look back with pride on the services my pen may have rendered Chess; but I write no more in the cause. A quiet observer only, now, of CHESS and CHESS PLAYERS, I find the latter fully capable of sounding their own trumpets.",
+          "span": {
+            "page": 1,
+            "from": 884,
+            "to": 1136
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "G. W.",
+          "span": {
+            "page": 1,
+            "from": 1138,
+            "to": 1143
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Stock Exchange, 1850.",
+          "span": {
+            "page": 1,
+            "from": 1145,
+            "to": 1166
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 1,
+        "startOffset": 0,
+        "endPage": 1,
+        "endOffset": 1167
+      }
+    },
+    {
+      "id": "u-p2-e6b190f6",
+      "kind": "text",
+      "title": "The Chess Automaton (opening)",
+      "region": {
+        "notation": "descriptive-en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "THE CHESS AUTOMATON.",
+          "span": {
+            "page": 2,
+            "from": 0,
+            "to": 20
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "“Doubtless, the pleasure is as great\nOf being cheated, as to cheat.”—BUTLER.",
+          "span": {
+            "page": 2,
+            "from": 22,
+            "to": 98
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Man may be fairly styled an animal of the class “gullible.” From the hour of his birth till the day of his death, never does the organ of credulity cease to bump out his cerebrum. It is a common saying among the legs of the turf, that “there is a flat born every minute.” No dictum can be based on better grounds. Man appears to glory in being swindled, upon the same principle that leads Shakspeare’s citizen to boast of “having had losses.” Man is “done brown” daily; but never gets wholly baked, in the scorching oven of experience. The bumpkin yet gapes at Doncaster for the “little pea” beneath the thimble, with the same intense degree of viridity that poor Paddy drops his tinpenny into the big beggarman’s hat, in the full belief his copper will return to him hereafter in the form of gold.",
+          "span": {
+            "page": 2,
+            "from": 100,
+            "to": 898
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "As was man in the beginning, touching his largeness of swallow, so is he now, and so will he ever be. This quality is part and parcel of his essence; and experience here availeth him not. Almost within our own recollection, did the bottle conjuror draw his hundreds, and the Cock Lane ghost her thousands. Each Scaramuccia fills the benches; whether it be Johanna and her cradle; or Chabot, with his beefsteak stewed in Prussic acid. The mob who have seen the show come away content, lest they be taken for dupes. Robert Macaire bows them forth; and Bertrand, beating the big drum, safely appeals to the verdict of the outgoers, as he calls on the multitude to tread in their path.",
+          "span": {
+            "page": 2,
+            "from": 900,
+            "to": 1581
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "These sage reflections, and many more, equally pithy, suggested themselves irresistibly to our mind, while dusting the books in our humble library one sunny morning last week. During this interesting process, a thick tome fell on our head, quite “promiscuously;” and taking it up, on the principle of trying the “sortes Virgilianæ,” we found it to consist of some half-dozen, or more, learned and voluminous tracts, on the subject of the automaton chess-player.",
+          "span": {
+            "page": 2,
+            "from": 1583,
+            "to": 2044
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The Automaton Chess-Player! Lofty title! magniloquent cognomen! A composition of brass or wood, of ivory or of iron, called forth from the forest or the mine, to do duty, at no notice, for a Philidor, a La Bourdonnais, or a M’Donnell; and going sententiously through the process of reasoning and calculation—inviting throughout Europe, all comers to break a spear in the tented field, and dealing forth checkmate so liberally from the unaided resources of its own precious block-head—marshalling its forces on the plain, and conducting them faithfully hither and thither, literally without seeing the board—courting the combat with our stoutest paladins, for some sixty or seventy years—and foiling every attempt to discover the whereabouts of the Promethean spark within—upsetting kings and kaisars, knights and castles, honest men and rooks, mitres and Amazons, as the boy knocks down his tiny ninepins—redressing the wrongs of injured queens, and seating them once more on their thrones of ivory or of ebon—conquering Napoleon Bonaparte and Frederick of Prussia in the mimic field of war, and forcing Eugene Beauharnois to cry “ransom”—lording it, in the strong spell of knowledge, over court and cottage, yet every where carrying off the laurel. Seriously do we pronounce the career of the Automaton to have been more gloriously brilliant, and certainly less bloodstained, than that of the greatest warrior who ever founded a kingdom or a dynasty.",
+          "span": {
+            "page": 2,
+            "from": 2046,
+            "to": 3497
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The Chess-playing Automaton has never yet received, here, the meed of notoriety so long since fairly won. The British know him chiefly by name, though he has visited their shores, and dived his hand into their pockets. Be it ours, on the present occasion, to elucidate the subject, and place the great Turk on that niche in the temple of Fame, so justly due to his achievements. Alexander the Great had his Quintus Curtius. The Automaton, like Henri Quatre, must have his Sully.",
+          "span": {
+            "page": 2,
+            "from": 3499,
+            "to": 3977
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "We shall deal, however, with King Log, as beseemeth the scribe living among a free people. Great names may not hoodwink our eyes; and if we ever meet with an ass in the lion’s skin, we shall make bold to cudgel him out. We can distinguish between real merit and merely ingenious pretension; while we claim a right on all occasions to call things by their proper names—a cat being to us a cat. For three-quarters of a century, the Automaton Chess-man has been inscribed on a page of the history of earth, as of a construction and constitution absurdly miraculous; for when before did metal think, or timber calculate? We shall now examine whether the Automaton is best entitled to be typified as Jupiter Tonans or Jupiter Scapin, as Murat or Mantalini.",
+          "span": {
+            "page": 2,
+            "from": 3979,
+            "to": 4730
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Let us here deposit, logically, a rough definition of what properly constitutes an automaton.",
+          "span": {
+            "page": 2,
+            "from": 4732,
+            "to": 4825
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "An automaton is a machine made by human hands, capable of performing sundry movements, gestures, or actions, of itself, upon the setting in motion of certain springs, or forms of power. As long as these means to the end desired are kept up and maintained, so long will the automaton perform; continuing its operations during the whole time the moving principle remains in a healthy state. Such is an automaton in its most simple shape of existence.",
+          "span": {
+            "page": 2,
+            "from": 4827,
+            "to": 5275
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The flying dove of Archytas, mentioned by Aulus Gellius (Noct. At., lib. x. c. 12); as also the wooden eagle of Regiomontanus, which flew from the city to meet the emperor, and, having saluted him, returned back again, if they ever existed at all, may be fairly styled automata; as was the iron fly, which, at a banquet, flew out of its master’s hands, and, first taking a round of the hall, again settled at the starting point (Apol., c. x. sect. 1). The trumpeter of Maelzel, the flute-player of Vaucanson, the Apollonicon of Flight and Robson, the wooden lady playing the pianoforte (her family is tolerably numerous!), and a hundred other similarly curious engines of the same class of automata, are doubtless familiar to the recollections of our readers.",
+          "span": {
+            "page": 2,
+            "from": 5277,
+            "to": 6036
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "A second class of automata, like the first, may be worked by machinery, chiefly self-acting, upon a fixed principle; possessing, however, at the same time, a communication, not immediately apparent, with human agency; and hence, changing the regular order and succession of their movements, according to existing circumstances. There is no third class of automata; since that form of automaton depending exclusively on human aid, however disguised, is but a spurious scion of the tree.",
+          "span": {
+            "page": 2,
+            "from": 6038,
+            "to": 6523
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "Can the Chess-player be ranked among either one of the legitimate species of automata? The crowd, who look only on the surface, have for seventy years answered this question in the affirmative, and placed Mr. Block in our second class of automata; but have they done so correctly? Nous verrons. Were we to order a watch of Monsieur Leroy, which, at the word of command, would point its hands to whatsoever part of the dial we directed, the skilful French horologer would reply, that nothing but a living human hand could so shape its power of movement. Are not the two cases strictly on a par? Which, then, is the correct respondent, Monsieur Leroy or the beast called Legion? We love a correct definition. The Automaton Chess-player was either a gross piece of humbug, or it was a sentient being, endowed, like man himself, with volition, judgment, and all the rest of it; but in neither case was it an automaton. Most true is it, that whenever Legion cannot readily solve any given problem, he prefers either adopting the cry of “miracle,” or gulping down any solution offered, to seeking for himself the key to the mystery, through the medium of patient and laboured investigation.",
+          "span": {
+            "page": 2,
+            "from": 6525,
+            "to": 7709
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "But we may not further lengthen out our prologue to the farce; so pass we on at once to a glance at the original creation, life, and adventures, of our timber Frankenstein.",
+          "span": {
+            "page": 2,
+            "from": 7711,
+            "to": 7883
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [],
+      "readings": 0,
+      "status": "ok",
+      "flags": [],
+      "source": {
+        "startPage": 2,
+        "startOffset": 0,
+        "endPage": 2,
+        "endOffset": 7884
+      }
+    }
+  ]
+}

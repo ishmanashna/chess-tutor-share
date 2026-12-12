@@ -1,6 +1,186 @@
 {
   "books": [
     {
+      "slug": "willis-automaton-chess-player-1821",
+      "id": "willis-automaton-chess-player-1821",
+      "title": "An Attempt to Analyse the Automaton Chess Player",
+      "subtitle": "Texto completo · sin partidas enlazadas",
+      "author": "Robert Willis",
+      "year": 1821,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 5,
+      "addedAt": "2026-12-12T06:27:12.686Z"
+    },
+    {
+      "slug": "oxford-graduate-automaton-chess-player-1819",
+      "id": "oxford-graduate-automaton-chess-player-1819",
+      "title": "Observations on the Automaton Chess Player",
+      "subtitle": "Texto completo · sin partidas enlazadas",
+      "author": "An Oxford Graduate (anonymous)",
+      "year": 1819,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 2,
+      "addedAt": "2026-12-12T06:27:12.680Z"
+    },
+    {
+      "slug": "penn-maxims-chess-player",
+      "id": "penn-maxims-chess-player",
+      "title": "Maxims and Hints for a Chess Player",
+      "subtitle": "Extracto de lectura · sin partidas enlazadas",
+      "author": "Richard Penn",
+      "year": 1842,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 1,
+      "addedAt": "2026-12-12T06:27:12.674Z"
+    },
+    {
+      "slug": "young-chess-generalship-1910",
+      "id": "young-chess-generalship-1910",
+      "title": "Chess Generalship: Grand Reconnaissance",
+      "subtitle": "Texto completo · sin partidas enlazadas",
+      "author": "Franklin K. Young",
+      "year": 1910,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 14,
+      "addedAt": "2026-12-12T06:27:12.670Z"
+    },
+    {
+      "slug": "caxton-game-and-playe-1883",
+      "id": "caxton-game-and-playe-1883",
+      "title": "Game and Playe of the Chesse",
+      "subtitle": "Texto completo · sin partidas enlazadas",
+      "author": "Jacobus de Cessolis · William Caxton, trans. · W. E. A. Axon, ed.",
+      "year": 1883,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 13,
+      "addedAt": "2026-12-12T06:27:12.631Z"
+    },
+    {
+      "slug": "edge-morphy-exploits-1859",
+      "id": "edge-morphy-exploits-1859",
+      "title": "The Exploits and Triumphs of Paul Morphy",
+      "subtitle": "Texto completo · sin partidas enlazadas",
+      "author": "Frederick Milnes Edge",
+      "year": 1859,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 22,
+      "addedAt": "2026-12-12T06:27:12.599Z"
+    },
+    {
+      "slug": "bird-chess-history-1893",
+      "id": "bird-chess-history-1893",
+      "title": "Chess History and Reminiscences",
+      "subtitle": "Texto completo · sin partidas enlazadas",
+      "author": "Henry Edward Bird",
+      "year": 1893,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 14,
+      "addedAt": "2026-12-12T06:27:12.571Z"
+    },
+    {
+      "slug": "capablanca-corzo-game1",
+      "id": "capablanca-corzo-game1",
+      "title": "My Chess Career",
+      "subtitle": "Extractos jugables: Corzo y Raubitscheck, capitulos II-III",
+      "author": "José Raúl Capablanca",
+      "year": 1920,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 3,
+      "addedAt": "2026-12-12T06:27:12.549Z"
+    },
+    {
+      "slug": "greco-lewis-1833-first-main-score",
+      "id": "greco-lewis-1833-first-main-score",
+      "title": "A Treatise on the Game of Chess",
+      "subtitle": "Extracto jugable: primera partida y once notas",
+      "author": "Gioachino Greco, translated and annotated by William Lewis",
+      "year": 1833,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 1,
+      "addedAt": "2026-12-12T06:27:12.543Z"
+    },
+    {
+      "slug": "staunton-diagram4-excerpt",
+      "id": "staunton-diagram4-excerpt",
+      "title": "The Chess-Player's Text Book",
+      "subtitle": "Extracto jugable: mates con rey y dama y rey y torre, diagramas 4–5",
+      "author": "Howard Staunton",
+      "year": 1849,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 2,
+      "addedAt": "2026-12-12T06:27:12.537Z"
+    },
+    {
+      "slug": "lasker-common-sense-first-lecture",
+      "id": "lasker-common-sense-first-lecture",
+      "title": "Common Sense in Chess",
+      "subtitle": "Extracto jugable: prefacio e inicio de la primera lección",
+      "author": "Emanuel Lasker",
+      "year": 1910,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 3,
+      "addedAt": "2026-12-12T06:27:12.533Z"
+    },
+    {
+      "slug": "vazquez-analisis-ajedrez-1874",
+      "id": "vazquez-analisis-ajedrez-1874",
+      "title": "Análisis del juego de ajedrez",
+      "subtitle": "Extracto: signos y abreviaturas (pp. 21–22)",
+      "author": "Andrés Clemente Vázquez",
+      "year": 1874,
+      "lang": "es",
+      "license": "public-domain",
+      "unitCount": 1,
+      "addedAt": "2026-12-12T06:27:12.528Z"
+    },
+    {
+      "slug": "walker-chess-and-chess-players-1850",
+      "id": "walker-chess-and-chess-players-1850",
+      "title": "Chess & Chess-Players",
+      "subtitle": "1850 excerpts: Preface and the opening of The Chess Automaton",
+      "author": "George Walker",
+      "year": 1850,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 2,
+      "addedAt": "2026-12-12T06:27:12.524Z"
+    },
+    {
+      "slug": "borao-el-ajedrez-1858",
+      "id": "borao-el-ajedrez-1858",
+      "title": "El ajedrez",
+      "subtitle": "Selección de 1858: prólogo, variantes históricas y reglas de urbanidad",
+      "author": "Jerónimo Borao",
+      "year": 1858,
+      "lang": "es",
+      "license": "public-domain",
+      "unitCount": 3,
+      "addedAt": "2026-12-12T06:27:12.518Z"
+    },
+    {
+      "slug": "staunton-blue-book-of-chess-1910",
+      "id": "staunton-blue-book-of-chess-1910",
+      "title": "The Blue Book of Chess",
+      "subtitle": "Chapters I–II through the defences, plus four Morphy games",
+      "author": "Howard Staunton (revised edition)",
+      "year": 1910,
+      "lang": "en",
+      "license": "public-domain",
+      "unitCount": 38,
+      "addedAt": "2026-11-19T17:46:29.595Z"
+    },
+    {
       "slug": "philidor-studies-of-chess-1803",
       "id": "philidor-studies-of-chess-1803",
       "title": "Studies of Chess (Philidor’s own games)",
@@ -13,16 +193,16 @@
       "addedAt": "2026-11-19T17:56:59.823Z"
     },
     {
-      "slug": "staunton-blue-book-of-chess-1910",
-      "id": "staunton-blue-book-of-chess-1910",
-      "title": "The Blue Book of Chess (Philidor games)",
-      "subtitle": "Chapter I and four illustrative games of Philidor’s Defence",
-      "author": "Howard Staunton (revised edition)",
-      "year": 1910,
+      "slug": "capablanca-chess-fundamentals-1921",
+      "id": "capablanca-chess-fundamentals-1921",
+      "title": "Chess Fundamentals",
+      "subtitle": "Part II: 14 annotated games and author’s notes",
+      "author": "J. R. Capablanca",
+      "year": 1921,
       "lang": "en",
       "license": "public-domain",
-      "unitCount": 7,
-      "addedAt": "2026-11-19T17:46:29.595Z"
+      "unitCount": 15,
+      "addedAt": "2026-11-19T16:33:59.918Z"
     },
     {
       "slug": "edward-lasker-chess-checkers-1918",
@@ -45,17 +225,6 @@
       "license": "public-domain",
       "unitCount": 154,
       "addedAt": "2026-11-19T16:35:23.301Z"
-    },
-    {
-      "slug": "capablanca-chess-fundamentals-1921",
-      "id": "capablanca-chess-fundamentals-1921",
-      "title": "Chess Fundamentals",
-      "author": "J. R. Capablanca",
-      "year": 1921,
-      "lang": "en",
-      "license": "public-domain",
-      "unitCount": 14,
-      "addedAt": "2026-11-19T16:33:59.918Z"
     }
   ]
 }

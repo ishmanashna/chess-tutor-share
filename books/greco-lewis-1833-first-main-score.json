@@ -1,0 +1,693 @@
+{
+  "format": "chess-tutor-book/1",
+  "book": {
+    "id": "greco-lewis-1833-first-main-score",
+    "title": "A Treatise on the Game of Chess",
+    "subtitle": "Extracto jugable: primera partida y once notas",
+    "author": "Gioachino Greco, translated and annotated by William Lewis",
+    "year": 1833,
+    "lang": "en",
+    "license": "public-domain",
+    "provenance": {
+      "intake": "text",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_treatise_on_the_game_of_chess_(IA_ATreatiseOnTheGameOfChess).pdf"
+    },
+    "pipeline": {
+      "version": "0.1",
+      "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+      "procedure": "pipeline"
+    }
+  },
+  "units": [
+    {
+      "id": "u-p20-6b6b7e8f",
+      "kind": "game",
+      "title": "First Game",
+      "region": {
+        "notation": "descriptive-en",
+        "lang": "en"
+      },
+      "pipeline": {
+        "version": "0.1",
+        "profileHash": "c2150510607e0a68e6cc14d9cffdf63e05e8e5b8c7e07c0e0a6d3d325dcdea21",
+        "procedure": "pipeline"
+      },
+      "segments": [
+        {
+          "id": "s0",
+          "start": {
+            "start": true
+          },
+          "positionFrom": "standard",
+          "moves": [
+            {
+              "san": "e4",
+              "src": "K. P. two squares",
+              "span": {
+                "page": 20,
+                "from": 276,
+                "to": 293
+              }
+            },
+            {
+              "san": "e5",
+              "src": "K. P. two squares",
+              "span": {
+                "page": 20,
+                "from": 326,
+                "to": 343
+              }
+            },
+            {
+              "san": "Nf3",
+              "src": "K. Kt. to K. B. third square",
+              "span": {
+                "page": 20,
+                "from": 351,
+                "to": 379
+              }
+            },
+            {
+              "san": "Nc6",
+              "src": "Q. Kt. to Q. B. third sq.",
+              "span": {
+                "page": 20,
+                "from": 387,
+                "to": 412
+              }
+            },
+            {
+              "san": "Bc4",
+              "src": "K. B. to Q. B. fourth sq.",
+              "span": {
+                "page": 20,
+                "from": 418,
+                "to": 443
+              }
+            },
+            {
+              "san": "Bc5",
+              "src": "K. B. to Q. B. fourth sq.",
+              "span": {
+                "page": 20,
+                "from": 455,
+                "to": 480
+              }
+            },
+            {
+              "san": "c3",
+              "src": "Q. B. P. one square",
+              "span": {
+                "page": 20,
+                "from": 486,
+                "to": 505
+              }
+            },
+            {
+              "san": "Nf6",
+              "src": "K. Kt. to K. B. third sq.",
+              "span": {
+                "page": 20,
+                "from": 522,
+                "to": 547
+              }
+            },
+            {
+              "san": "d4",
+              "src": "Q. P. two squares",
+              "span": {
+                "page": 20,
+                "from": 554,
+                "to": 571
+              }
+            },
+            {
+              "san": "exd4",
+              "src": "K. P. takes P.",
+              "span": {
+                "page": 20,
+                "from": 590,
+                "to": 604
+              }
+            },
+            {
+              "san": "cxd4",
+              "src": "Q. B. P. takes P.",
+              "span": {
+                "page": 20,
+                "from": 610,
+                "to": 627
+              }
+            },
+            {
+              "san": "Bb4+",
+              "src": "K. B. checks at adv. Q. Kt.",
+              "span": {
+                "page": 20,
+                "from": 648,
+                "to": 675
+              }
+            },
+            {
+              "san": "Nc3",
+              "src": "Q. Kt. to Q. B. third sq.",
+              "span": {
+                "page": 20,
+                "from": 738,
+                "to": 763
+              }
+            },
+            {
+              "san": "Nxe4",
+              "src": "K. Kt. takes K. P.",
+              "span": {
+                "page": 20,
+                "from": 775,
+                "to": 793
+              }
+            },
+            {
+              "san": "O-O",
+              "src": "K. castles",
+              "span": {
+                "page": 21,
+                "from": 59,
+                "to": 69
+              }
+            },
+            {
+              "san": "Nxc3",
+              "src": "K. Kt. takes Q. Kt.",
+              "span": {
+                "page": 21,
+                "from": 98,
+                "to": 117
+              }
+            },
+            {
+              "san": "bxc3",
+              "src": "Q. Kt. P. takes Kt.",
+              "span": {
+                "page": 21,
+                "from": 124,
+                "to": 143
+              }
+            },
+            {
+              "san": "Bxc3",
+              "src": "K. B. takes P.",
+              "span": {
+                "page": 21,
+                "from": 159,
+                "to": 173
+              }
+            },
+            {
+              "san": "Qb3",
+              "src": "Q. to Q. Kt, third square",
+              "span": {
+                "page": 21,
+                "from": 180,
+                "to": 205
+              }
+            },
+            {
+              "san": "Bxa1",
+              "src": "K. B. takes Q. R.",
+              "span": {
+                "page": 21,
+                "from": 214,
+                "to": 231
+              }
+            },
+            {
+              "san": "Bxf7+",
+              "src": "K. B. takes K. B. P.",
+              "span": {
+                "page": 21,
+                "from": 238,
+                "to": 258
+              }
+            },
+            {
+              "san": "Kf8",
+              "src": "K. to K. B. square",
+              "span": {
+                "page": 21,
+                "from": 270,
+                "to": 288
+              }
+            },
+            {
+              "san": "Bg5",
+              "src": "Q. B. to adv. K. Kt. fourth",
+              "span": {
+                "page": 21,
+                "from": 406,
+                "to": 433
+              }
+            },
+            {
+              "san": "Ne7",
+              "src": "Q. Kt. to K. second square",
+              "span": {
+                "page": 21,
+                "from": 441,
+                "to": 467
+              }
+            },
+            {
+              "san": "Ne5",
+              "src": "K. Kt. to adv. K. fourthsquare",
+              "span": {
+                "page": 21,
+                "from": 548,
+                "to": 572
+              },
+              "spans": [
+                {
+                  "page": 21,
+                  "from": 548,
+                  "to": 572
+                },
+                {
+                  "page": 21,
+                  "from": 605,
+                  "to": 611
+                }
+              ]
+            },
+            {
+              "san": "Bxd4",
+              "src": "K. B. takes P.",
+              "span": {
+                "page": 21,
+                "from": 580,
+                "to": 594
+              }
+            },
+            {
+              "san": "Bg6",
+              "src": "K. B. to adv. K. Kt. thirdsquare",
+              "span": {
+                "page": 21,
+                "from": 620,
+                "to": 646
+              },
+              "spans": [
+                {
+                  "page": 21,
+                  "from": 620,
+                  "to": 646
+                },
+                {
+                  "page": 21,
+                  "from": 682,
+                  "to": 688
+                }
+              ]
+            },
+            {
+              "san": "d5",
+              "src": "Q. P. two squares",
+              "span": {
+                "page": 21,
+                "from": 654,
+                "to": 671
+              }
+            },
+            {
+              "san": "Qf3+",
+              "src": "Q.  to K. B. third squareand checks",
+              "span": {
+                "page": 21,
+                "from": 694,
+                "to": 719
+              },
+              "spans": [
+                {
+                  "page": 21,
+                  "from": 694,
+                  "to": 719
+                },
+                {
+                  "page": 21,
+                  "from": 760,
+                  "to": 770
+                }
+              ]
+            },
+            {
+              "san": "Bf5",
+              "src": "Q. B. to K. B. fourth sq.",
+              "span": {
+                "page": 21,
+                "from": 727,
+                "to": 752
+              }
+            },
+            {
+              "san": "Bxf5",
+              "src": "K. B. takes Q. B.",
+              "span": {
+                "page": 21,
+                "from": 777,
+                "to": 794
+              }
+            },
+            {
+              "san": "Bxe5",
+              "src": "K. B. takes K. Kt.",
+              "span": {
+                "page": 21,
+                "from": 810,
+                "to": 828
+              }
+            },
+            {
+              "san": "Be6+",
+              "src": "K. B. to adv. K.  third sq.checking with the Q.",
+              "span": {
+                "page": 21,
+                "from": 838,
+                "to": 865
+              },
+              "spans": [
+                {
+                  "page": 21,
+                  "from": 838,
+                  "to": 865
+                },
+                {
+                  "page": 21,
+                  "from": 908,
+                  "to": 928
+                }
+              ]
+            },
+            {
+              "san": "Bf6",
+              "src": "K. B. to its third square",
+              "span": {
+                "page": 21,
+                "from": 874,
+                "to": 899
+              }
+            },
+            {
+              "san": "Bxf6",
+              "src": "Q. B. takes K. B.",
+              "span": {
+                "page": 21,
+                "from": 935,
+                "to": 952
+              }
+            },
+            {
+              "san": "gxf6",
+              "src": "K. Kt. P. takes Q. B.",
+              "span": {
+                "page": 21,
+                "from": 969,
+                "to": 990
+              }
+            },
+            {
+              "san": "Qxf6+",
+              "src": "Q. takes P. and checks",
+              "span": {
+                "page": 21,
+                "from": 997,
+                "to": 1019
+              }
+            },
+            {
+              "san": "Ke8",
+              "src": "K. to his square.",
+              "span": {
+                "page": 21,
+                "from": 1031,
+                "to": 1048
+              }
+            },
+            {
+              "san": "Qf7#",
+              "src": "Q. checkmates at adv. K.B.\n       second square.",
+              "span": {
+                "page": 21,
+                "from": 1054,
+                "to": 1103
+              }
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "at": {
+            "segment": 0,
+            "ply": 0,
+            "variation": "main"
+          },
+          "text": "The attack in this game and the variations, after the Black's ninth\r\nmove, is remarkably well played.",
+          "span": {
+            "page": 20,
+            "from": 804,
+            "to": 905
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 8,
+            "variation": "main"
+          },
+          "text": "This move is generally played, it is not in my opinion equal to Q. to\r\nK. second square.",
+          "span": {
+            "page": 20,
+            "from": 914,
+            "to": 1002
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 11,
+            "variation": "main"
+          },
+          "text": "Instead of this move you should play K. P. one square.",
+          "span": {
+            "page": 20,
+            "from": 1010,
+            "to": 1064
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 13,
+            "variation": "main"
+          },
+          "text": "It would be better to play Q. B. to Q. second square, and if Black\r\ntake it, you must take K.B. with Q. Kt. defending the K. P. Black would,\r\nhowever, then have at least as good a game as the White by advancing the\r\nQ. P. two squares.",
+          "span": {
+            "page": 20,
+            "from": 1072,
+            "to": 1306
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 16,
+            "variation": "main"
+          },
+          "text": "Black ought to take the Kt. with the K. B. and then play Q. P. two\r\n squares or castle.",
+          "span": {
+            "page": 21,
+            "from": 1115,
+            "to": 1202
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 18,
+            "variation": "main"
+          },
+          "text": "It would be better to remove the K.B. to K. second square, or to play\r\nQ, P, two squares.",
+          "span": {
+            "page": 21,
+            "from": 1210,
+            "to": 1299
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 19,
+            "variation": "main"
+          },
+          "text": "This move decides the game in your favour; none but a good player\r\n would leave the Rook en prise of the B.; the attack  is, however, irre\r\n\r\n sistible.",
+          "span": {
+            "page": 21,
+            "from": 1308,
+            "to": 1460
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 20,
+            "variation": "main"
+          },
+          "text": "In a variation the B. takes Q. P.",
+          "span": {
+            "page": 21,
+            "from": 1468,
+            "to": 1501
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 25,
+            "variation": "main"
+          },
+          "text": "K. R. to K. square would also win the game.",
+          "span": {
+            "page": 21,
+            "from": 1514,
+            "to": 1557
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 31,
+            "variation": "main"
+          },
+          "text": "This move shews how much better  it was on the fourteenth move to\r\n play the K. B. to adv. K. Kt. third than to adv. K. R. fourth square.",
+          "span": {
+            "page": 21,
+            "from": 1566,
+            "to": 1703
+          }
+        },
+        {
+          "at": {
+            "segment": 0,
+            "ply": 32,
+            "variation": "main"
+          },
+          "text": "If he were to move the K. to his square, you must check with K. B.\r\n at his K, Kt. third square, and then checkmate with Q. at his K. B. second\r\n\r\n square.",
+          "span": {
+            "page": 21,
+            "from": 1712,
+            "to": 1867
+          }
+        }
+      ],
+      "variations": [],
+      "checkpoints": [],
+      "skips": [
+        {
+          "kind": "page-number",
+          "span": {
+            "page": 20,
+            "from": 0,
+            "to": 4
+          },
+          "text": "{20}"
+        },
+        {
+          "kind": "page-number",
+          "span": {
+            "page": 21,
+            "from": 0,
+            "to": 4
+          },
+          "text": "{21}"
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 20,
+            "from": 273,
+            "to": 275
+          },
+          "text": "1."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 20,
+            "from": 551,
+            "to": 553
+          },
+          "text": "5."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 21,
+            "from": 56,
+            "to": 58
+          },
+          "text": "8."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 21,
+            "from": 121,
+            "to": 123
+          },
+          "text": "9."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 21,
+            "from": 234,
+            "to": 237
+          },
+          "text": "11."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 21,
+            "from": 773,
+            "to": 776
+          },
+          "text": "16."
+        },
+        {
+          "kind": "other",
+          "span": {
+            "page": 21,
+            "from": 931,
+            "to": 934
+          },
+          "text": "18."
+        }
+      ],
+      "readings": 1,
+      "status": "ok",
+      "flags": [
+        {
+          "kind": "other",
+          "rule": "agent-moves",
+          "note": "SAN/UCI written by the reader; checker replays, does not parse printed notation."
+        }
+      ],
+      "result": "1-0",
+      "source": {
+        "startPage": 20,
+        "startOffset": 0,
+        "endPage": 21,
+        "endOffset": 1871
+      }
+    }
+  ]
+}
